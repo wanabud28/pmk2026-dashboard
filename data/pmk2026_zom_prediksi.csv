@@ -1,0 +1,700 @@
+no,zom,daerah_kabupaten,awal_musim,perbandingan_awal_normal,sifat_musim,puncak_musim,perbandingan_puncak_normal,panjang_musim_dasarian,perbandingan_panjang_normal,sifat_musim_mar_agt,hujan_terendah_mar_agt,perbandingan_hujan_terendah,page
+1,ACEH_01,"Aceh Besar bagian timur, Aceh Besar bagian selatan dan Pidie bagian barat",MEI II,SAMA,N,JUL,SAMA,15,LEBIH PANJANG 2,,,,48
+2,ACEH_02,"Pidie bagian utara, Pidie Jaya bagian utara, Bireuen bagian utara",MEI II,SAMA,N,JUL,MUNDUR 1,15,LEBIH PANJANG 2,,,,48
+3,ACEH_03,"Bireuen bagian timur, Aceh Utara bagian utara, Kota Lhokseumawe dan Aceh Timur bagian utara.",JUN I,MUNDUR 2,N,JUN,SAMA,12,LEBIH PENDEK 2,,,,48
+4,ACEH_04,"Aceh Utara bagian timur, Aceh Timur bagian utara, Kota Langsa dan Aceh Tamiang bagian utara.",JUN I,SAMA,N,JUN,SAMA,8,SAMA,,,,48
+5,ACEH_05,"Aceh Besar bagian utara, Kota Banda Aceh, Kota Sabang",SUDAH MK,SUDAH MK,N,JUL,SAMA,28,LEBIH PANJANG >= 3,,,,48
+6,ACEH_06,"Aceh Besar bagian selatan, Aceh Jaya bagian utara dan Pidie bagian barat",JUN I,MAJU 1,N,JUL,SAMA,8,LEBIH PANJANG 2,,,,48
+7,ACEH_07,"Aceh Besar bagian utara, Pidie bagian selatan, Pidie Jaya bagian barat, Aceh Barat bagian timur, Nagan Raya bagian timur, Aceh tengah bagian barat dan Gayo Lues bagian barat.",JUN II,SAMA,N,JUL,SAMA,7,LEBIH PANJANG 1,,,,48
+8,ACEH_08,"Aceh Tengah bagian utara, Aceh Timur bagian barat, Aceh Utara bagian selatan, Bener Meriah, Bireuen bagian selatan, Pidie bagian Timur dan Pidie Jaya bagian timur",JUN II,MUNDUR 1,N,AGT,MUNDUR 1,9,LEBIH PANJANG 1,,,,48
+9,ACEH_09,"Aceh Tamiang bagian barat, Aceh Timur bagian timur, Gayo Lues bagian timur",SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,3,SAMA,,,,48
+10,ACEH_10,"Aceh Tengah bagian timur, Aceh Timur bagian selatan, sebagian kecil Bener Meriah bagian tenggara, Gayo Lues bagian utara",JUN I,MAJU 2,BN,JUL,SAMA,7,LEBIH PANJANG >= 3,,,,49
+11,ACEH_11,"Aceh Jaya bagian timur, Aceh Barat bagian utara dan Pidie bagian selatan.",,,,,,,,N,JUL,SAMA,49
+12,ACEH_12,"Aceh Jaya bagian selatan, Aceh Barat bagian selatan, Nagan Raya bagian barat dan Aceh Barat Daya bagian barat.",,,,,,,,N,JUL,MUNDUR 1,49
+13,ACEH_13,"Nagan Raya bagian selatan, Aceh Barat Daya bagian timur, Aceh Selatan bagian utara, Aceh Tenggara bagian barat dan Gayo Lues bagian selatan.",,,,,,,,N,JUN,SAMA,49
+14,ACEH_14,"Aceh Tamiang bagian selatan, Aceh Tenggara bagian timur dan Gayo Lues bagian timur",,,,,,,,N,JUL,SAMA,49
+15,ACEH_15,"Aceh Selatan bagian selatan, Aceh Singkil bagian timur, Kota Subulussalam dan Aceh Tenggara bagian selatan.",,,,,,,,N,JUN,SAMA,49
+16,ACEH_16,Aceh Singkil bagian barat dan Simeulue,,,,,,,,N,JUN,SAMA,49
+17,SUMUT_01,Langkat bagian barat laut,SUDAH MK,SUDAH MK,N,SUDAH PUNCAK,SUDAH PUNCAK,11,LEBIH PANJANG >= 3,,,,49
+18,SUMUT_02,"Deli Serdang bagian barat laut, Kota Binjai, sebagian besar Kota Medan, Langkat bagian timur laut",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,49
+19,SUMUT_03,"Asahan bagian barat laut, Batu Bara, Deli Serdang bagian timur, Kota Medan bagian tenggara, Kota Tebing Tinggi, sebagian besar Serdang Bedagai, Simalungun bawah",JUN I,SAMA,N,JUN,SAMA,7,SAMA,,,,49
+20,SUMUT_04,"Asahan bagian timur, Kota Tanjung Balai, Labuhanbatu bagian hilir, Labuhanbatu Utara bagian hilir",MEI III,MAJU 2,BN,JUN,SAMA,8,LEBIH PANJANG >= 3,,,,50
+21,SUMUT_05,Labuhanbatu Selatan bagian selatan,MEI III,MAJU 1,N,JUN,SAMA,8,LEBIH PANJANG 1,,,,50
+22,SUMUT_06,"Deli Serdang bagian tengah, Medan Tuntungan, Langkat bagian lereng",,,,,,,,N,MAR,MUNDUR 1,50
+23,SUMUT_07,"Deli Serdang bagian tenggara, Kota Pematangsiantar, Serdang Bedagai bagian barat daya, Simalungun bagian tengah",SUDAH MK,SUDAH MK,N,SUDAH PUNCAK,SUDAH PUNCAK,6,LEBIH PANJANG 1,,,,50
+24,SUMUT_08,"Asahan bagian tengah, Simalungun bagian tenggara",FEB I,SAMA,N,MAR,MUNDUR 1,5,SAMA,,,,50
+25,SUMUT_09,"Asahan bagian tenggara, sebagian kecil Labuhanbatu, Labuhanbatu Utara bagian tengah",SUDAH MK,SUDAH MK,N,SUDAH PUNCAK,SUDAH PUNCAK,6,LEBIH PANJANG 1,,,,50
+26,SUMUT_10,"Deli Serdang bagian hulu, Karo bagian utara, Langkat bagian pegunungan, sebagian kecil Simalungun",MEI III,MAJU 2,BN,JUL,SAMA,9,LEBIH PANJANG >= 3,,,,50
+27,SUMUT_11,"Asahan bagian barat daya, Simalungun atas, Toba bagian barat laut",JUN I,MAJU 2,N,JUL,SAMA,6,LEBIH PANJANG >= 3,,,,50
+28,SUMUT_12,"Labuhanbatu bagian hulu, Labuhanbatu Selatan bagian barat laut, Labuhanbatu Utara bagian hulu, Padang Lawas Utara bagian timur laut, Toba bagian timur",,,,,,,,N,JUN,MAJU 1,50
+29,SUMUT_13,"Labuhanbatu Selatan bagian selatan, Padang Lawas Utara bagian timur",JUN II,MUNDUR 1,N,JUN,MAJU 1,7,SAMA,,,,50
+30,SUMUT_14,"Dairi bagian utara, Karo bagian selatan",MEI II,SAMA,N,JUL,SAMA,13,LEBIH PANJANG >= 3,,,,50
+31,SUMUT_15,"Dairi bagian tengah, Karo bagian tenggara, Pakpak Bharat bagian utara",MEI III,MAJU 1,N,JUL,SAMA,8,LEBIH PANJANG 1,,,,51
+32,SUMUT_16,Samosir bagian tengah dan Pulau Samosir,MEI II,SAMA,BN,JUL,SAMA,10,LEBIH PANJANG 1,,,,51
+33,SUMUT_17,"Dairi tepi danau, Humbang Hasundutan tepi danau, Karo tepi danau, Pakpak Bharat bagian timur, Samosir bagian tengah, Simalungun tepi danau, Tapanuli Utara bagian utara, Toba Samosir tepi danau",MEI III,MAJU 1,N,JUL,SAMA,8,LEBIH PANJANG 1,,,,51
+34,SUMUT_18,"Padang Lawas Utara bagian utara, Tapanuli Selatan bagian utara, Tapanuli Utara bagian tenggara, Toba Samosir bagian selatan",MEI III,MAJU 2,N,JUN,SAMA,8,LEBIH PANJANG 2,,,,51
+35,SUMUT_19,"Kota Padang Sidempuan, Padang Lawas bagian timur, Padang Lawas Utara bagian barat daya, Tapanuli Selatan bagian selatan",MEI II,SAMA,N,JUN,SAMA,13,LEBIH PANJANG >= 3,,,,51
+36,SUMUT_20,"Padang Lawas, sebagian kecil Padang Lawas Utara",JUN I,SAMA,N,JUN,SAMA,8,LEBIH PANJANG 1,,,,51
+37,SUMUT_21,"Humbang Hasundutan bagian tengah, Pakpak Bharat bagian timur, sebagian kecil Samosir",JUN I,MAJU 1,N,JUL,MUNDUR 1,6,SAMA,,,,51
+38,SUMUT_22,"Humbang Hasundutan bagian lereng barat, Tapanuli Tengah bagian timur",,,,,,,,N,JUN,SAMA,51
+39,SUMUT_23,"Kota Sibolga, Tapanuli Selatan bagian barat daya, Tapanuli Tengah bagian timur, Tapanuli Utara bagian barat daya",,,,,,,,N,JUN,SAMA,51
+40,SUMUT_24,"Kota Gunungsitoli, Nias, Nias Barat, Nias Selatan, Nias Utara, Mandailing Natal bagian barat, Tapanuli Selatan bagian selatan",,,,,,,,N,JUN,MAJU 1,51
+41,SUMUT_25,Mandailing Natal bagian tengah dan timur,JUN I,SAMA,N,JUN,SAMA,8,LEBIH PANJANG 1,,,,52
+42,SUMUT_26,Nias Selatan dan Mandailing Natal bagian selatan,,,,,,,,N,JUN,SAMA,52
+43,SUMBAR_01,"Pasaman Barat bagian barat, sebagian kecil Pasaman bagian barat (II Koto)",,,,,,,,N,JUN,SAMA,52
+44,SUMBAR_02,Pasaman bagian utara,JUN I,MAJU 1,N,JUN,SAMA,8,LEBIH PANJANG 2,,,,52
+45,SUMBAR_03,"Pasaman Barat bagian timur, Pasaman bagian selatan, sebagian besar Agam, sebagian kecil Padang Pariaman bagian utara (IV Koto Aur Malintang)",,,,,,,,N,JUN,SAMA,52
+46,SUMBAR_04,"Pasaman bagian timur, sebagian besar Lima Puluh Kota, sebagian kecil Agam bagian timur, Kota Bukittinggi, Tanah Datar bagian tengah, sebagian kecil Solok bagian utara",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,52
+47,SUMBAR_05,"sebagian besar Padang Pariaman, Kota Pariaman, Kota Padang bagian barat",,,,,,,,N,AGT,MUNDUR 1,52
+48,SUMBAR_06,"sebagian kecil Tanah Datar bagian barat, Kota Padang Panjang, sebagian kecil Padang Pariaman bagian timur, Kota Padang bagian timur",,,,,,,,N,JUN,MAJU 1,52
+49,SUMBAR_07,"Lima Puluh Kota bagian selatan, Kota Payakumbuh, Tanah Datar bagian timur, Kota Sawahlunto, sebagian kecil Kab. Sijunjung bagian barat",JUN II,SAMA,N,JUN,MAJU 1,8,LEBIH PANJANG 2,,,,52
+50,SUMBAR_08,"sebagian kecil Padang bagian selatan (Bungus Teluk Kabung), Pesisir Selatan bagian barat",,,,,,,,BN,AGT,MUNDUR 1,52
+51,SUMBAR_09,"sebagian besar Sijunjung, Kota Solok, sebagian besar Solok, sebagian kecil Pesisir Selatan bagian utara",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,53
+52,SUMBAR_10,"Dharmasraya, sebagian kecil Sijunjung bagian timur, Solok Selatan bagian timur, sebagian kecil Solok bagian timur",JUN II,SAMA,N,JUN,MAJU 1,11,LEBIH PANJANG 1,,,,53
+53,SUMBAR_11,"Solok Selatan bagian barat, Pesisir Selatan bagian timur",JUN I,SAMA,N,JUL,MAJU 1,12,SAMA,,,,53
+54,SUMBAR_12,Kepulauan Mentawai,,,,,,,,N,AGT,MUNDUR 1,53
+55,RIAU_01,"Rokan Hilir (Rantau Kopar), Bengkalis (Mandau), Dumai (Bukit Kapur, Medang Kampai, Dumai Timur, Dumai Barat, Dumai Selatan, dan Dumai Kota)",JUN I,MAJU 1,N,JUL,SAMA,8,LEBIH PANJANG 1,,,,53
+56,RIAU_02,"Dumai (Sungai Sembilan), dan Rokan Hilir (Batu Hampar, Rimba Melintang, Bangko Pusako, Tanah Putih Tanjung Melawan, dan Tanah Putih)",MEI III,MAJU 2,N,JUL,SAMA,9,LEBIH PANJANG 2,,,,53
+57,RIAU_03,Pelalawan (Kuala Kampar),SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,7,LEBIH PANJANG >= 3,,,,53
+58,RIAU_04,"Kepulauan Meranti (Rangsang, Rangsang Barat, dan Rangsang Pesisir)",SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,7,LEBIH PANJANG >= 3,,,,53
+59,RIAU_05,"Rokan Hulu (Bonai Darussalam), Bengkalis (Pinggir), dan Siak (Kandis dan Minas)",JUN I,SAMA,N,JUN,MAJU 1,8,SAMA,,,,53
+60,RIAU_06,"Bengkalis (Bukit Batu, Siak Kecil, Pinggir bagian timur laut), dan Siak (Sungai Mandau, Siak Sri Indrapura, Bunga Raya, Sabak Auh, Sungai Apit, Pusako, dan Mempura)",JUN I,SAMA,N,JUN,SAMA,7,SAMA,,,,53
+61,RIAU_07,"Siak (Dayun, Koto Gasib, Lubuk Dalam, Tualang, dan Kerinci Kanan), Pekanbaru (Rumbai Pesisir), Pelalawan (Pelalawan, Pangkalan Kerinci, Bandar Sei Kijang bagian timur, Langgam bagian timur laut, Pangkalan Kuras bagian utara, Bunut, Bandar Petalang bagian utara)",JUN I,SAMA,N,JUL,SAMA,8,LEBIH PANJANG 1,,,,54
+62,RIAU_08,Pelalawan (Teluk Meranti dan Kuala Kampar bagian Pulau Sumatera) dan Siak (Sungai Apit bagian tenggara),JUN I,SAMA,N,JUL,SAMA,7,LEBIH PENDEK 1,,,,54
+63,RIAU_09,"Pelalawan (Kuala Kampar bagain Pesisir Pulau Sumatera), Indragiri Hilir (Pulau Burung, Teluk Belengkong bagian utara, dan Kateman bagian utara)",JUN I,MAJU 3,BN,AGT,MUNDUR 1,8,LEBIH PANJANG >= 3,,,,54
+64,RIAU_10,"Indragiri Hilir (Pelangiran, Kateman bagian selatan, dan Mandah)",JUN II,SAMA,N,AGT,MUNDUR 1,7,SAMA,,,,54
+65,RIAU_11,"Indragiri Hilir (Gaung, Gaung Anak Serka bagian timur, Concong bagian timur, Kuala Indragiri bagian timur)",JUN I,SAMA,N,AGT,SAMA,11,LEBIH PENDEK 1,,,,54
+66,RIAU_12,Bengkalis (Rupat dan Rupat utara),JUN I,MAJU 3,N,JUL,SAMA,7,LEBIH PANJANG >= 3,,,,54
+67,RIAU_13,"Pelalawan (Kerumutan, Bandar Petalang bagian selatan, Pangkalan Lesung, dan Ukui bagian timur), Indragiri Hulu (Kuala Cenaku, Rengat, Rengat Barat, Lirik, Pasir Penyu, Lubuk Batu Jaya, Sungai Lala, dan Rakit Kulim), dan Indragiri Hilir (Gaung bagian barat, dan Kempas)",JUN I,SAMA,N,AGT,MUNDUR 1,11,SAMA,,,,54
+68,RIAU_14,"Indragiri Hulu (Siberida, Batang Gansal, dan Batang Cenaku), Indragiri Hilir (Keritang dan Kemuning)",MEI III,SAMA,N,AGT,MUNDUR 1,13,SAMA,,,,55
+69,RIAU_15,"Indragiri Hilir (Gaung bagian utara, Gaung Anak Serka, Tempuling, Batang Tuaka, Tembilahan, Tembilahan Hulu, Enok, Tanah Merah, Sungai Batang, Reteh, dan Kuala Indragiri bagian barat)",MEI III,SAMA,N,AGT,MUNDUR 1,12,LEBIH PENDEK 1,,,,55
+70,RIAU_16,"Rokan Hulu (Bangun Purba, Rambah, Rambah Samo, Rokan IV Koto, Ujung Batu, Tandung, Kabun, dan Pendalian IV Koto), Kampar (Koto Kampar Hulu, XII Koto Kampar, Kuok, dan Kampar Kiri bagian Barat Laut)\",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,55
+71,RIAU_17,"Kampar (Tapung Hilir, Tapung Hulu bagian timur laut, dan Tapung bagian timur) dan Pekanbaru (Rumbai)",MEI III,MUNDUR 1,N,JUL,MUNDUR 1,9,SAMA,,,,55
+72,RIAU_18,"Kepulauan Meranti (Pulau Merbau, Tebing Tinggi, Tebing Tinggi Barat, dan Tebing Tinggi Timur)",JUN I,MAJU 1,BN,JUL,MUNDUR 1,8,LEBIH PANJANG >= 3,,,,55
+73,RIAU_19,"Rokan Hilir (Pujud), Rokan Hulu (Kepenuhan Hulu, Kepenuhan bagian utara, Tambusai, Tambusai Utara, dan Rambah Hilir)",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,55
+74,RIAU_20,"Rokan Hulu (Kunto Darussalam dan Pagaran Tapah Darussalam), Kampar (Tapung Hulu bagian barat, Tapung bagian barat, Bangkinang, Bangkinang Kota bagian utara, Salo bagian utara, Kampar Utara, dan Kampar bagian utara)",JUN II,SAMA,N,JUN,MAJU 1,7,LEBIH PANJANG 1,,,,55
+75,RIAU_21,Kampar (Kampar Kiri Hulu),MEI III,MAJU 1,BN,JUL,SAMA,8,SAMA,,,,55
+76,RIAU_22,"Pekanbaru (Tenayan, Tenayan Raya, Lima Puluh, Sail, Bukit Raya, Marpoyan Damai, Sukajadi, Pekanbaru Kota, Senapelan, Payung Sekaki, Tampan), Pelalawan (Bandar Sei Kijang bagian barat dan Langgam bagian barat laut), dan Kampar (Siak Hulu, Perhentian Raja, Tambang, Kampa bagian selatan, Rumbio Jaya bagian selatan, Kampar bagian selatan, Bangkingan Kota bagian selatan, Salo bagian selatan, Kampar Kiri Hilir, Kampar Kiri Tengah, Gunung Sahilan, Kampar Kiri bagian timur, XIII Koto Kampar bagian timur)",JUN I,MAJU 1,N,AGT,MUNDUR 1,8,LEBIH PANJANG 2,,,,56
+77,RIAU_23,"Kepulauan Meranti (Tasik Putri Puyu, dan Merbau)",JUN I,MAJU 1,BN,JUN,SAMA,8,LEBIH PANJANG >= 3,,,,56
+78,RIAU_24,Bengkalis (Bengkalis),SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,7,LEBIH PANJANG >= 3,,,,56
+79,RIAU_25,Bengkalis (Bantan),SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,7,LEBIH PANJANG >= 3,,,,56
+80,RIAU_26,"Pelalawan (Langgam bagian barat daya, Pangkalan Kuras bagian barat, dan Ukui bagian barat), Kuantan Singingi (Seluruh Kecamatan), dan Indargiri Hulu (Peranap dan Batang Peranap)",MEI III,MAJU 1,BN,JUL,SAMA,9,LEBIH PENDEK 2,,,,56
+81,RIAU_27,"Rokan Hilir (Pasir Limau Kapas, Kubu, Kubu Babussalam, Simpang Kanan, Bagan Sinembah, Pekaitan, Bangko, dan Sinaboi)",JUN I,MAJU 1,BN,JUN,MAJU 1,8,LEBIH PANJANG 2,,,,56
+82,KEPRI_01,Pulau Jemaja,JUN I,MAJU > 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,56
+83,KEPRI_02,"Natuna bagian utara, Natuna bagian tengah, Natuna bagian selatan",MEI III,MAJU > 3,BN,AGT,SAMA,13,LEBIH PANJANG >= 3,,,,57
+84,KEPRI_03,"Bintan, Kota Tanjung Pinang",,,,,,,,N,AGT,MUNDUR 1,57
+85,KEPRI_04,Kota Batam bagian timur,JUN III,SAMA,N,AGT,SAMA,8,LEBIH PANJANG 2,,,,57
+86,KEPRI_05,Kota Batam bagian barat,SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,9,LEBIH PANJANG >= 3,,,,57
+87,KEPRI_06,Pulau Rempang,SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,8,LEBIH PANJANG >= 3,,,,57
+88,KEPRI_07,Pulau Galang,,,,,,,,N,JUN,MAJU 1,57
+89,KEPRI_08,"Pulau Karimun Besar, Pulau Kundur, Pulau Sugi",SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,20,LEBIH PANJANG >= 3,,,,57
+90,KEPRI_09,Lingga,,,,,,,,N,JUN,MAJU 1,57
+91,KEPRI_10,Singkep Barat,,,,,,,,N,JUN,MAJU 1,57
+92,KEPRI_11,Singkep,,,,,,,,N,MEI,MAJU > 1,57
+93,KEPRI_12,Pulau Siantan dan Matak,JUN III,SAMA,BN,AGT,SAMA,10,LEBIH PANJANG >= 3,,,,57
+94,KEPRI_13,Natuna Bagian Tenggara,SUDAH MK,SUDAH MK,BN,JUN,MUNDUR > 1,26,LEBIH PANJANG >= 3,,,,57
+95,KEPRI_14,"Pulau Tambelan, Natuna bagian tenggara",JUL II,MAJU 1,BN,AGT,SAMA,8,LEBIH PANJANG >= 3,,,,57
+96,JAMBI_01,"Dendang, Muara Sabak, Nipah Panjang, Rantau Rasau, Sadu",JUN II,MAJU 1,BN,AGT,SAMA,7,LEBIH PENDEK 2,,,,57
+97,JAMBI_02,"Jambi Luar kota, Kumpeh, Maro sebo, Tungkal Ilir, Dendang, Mendahara, MUara Sabak, Nipah panjang, Rantau Rasau, Sadu",JUN I,MAJU 1,BN,AGT,SAMA,11,SAMA,,,,57
+98,JAMBI_03,"Pengabuan, Tungkal Ulu",MEI II,SAMA,N,AGT,SAMA,14,SAMA,,,,57
+99,JAMBI_04,"Bathin XXIV, Mersam, Muara Bulian, Muara Tembesi, Pemayung, Jujuhan, Danau Teluk, Jambi Selatan, Jambi Timur,Jelutung, Kota Baru, Pasar Jambi, Pelayangan, Telanaipura, Jambi luar Kota, Kumpeh, Maro sebo, Mestong, Sekernan, Pauh, Pengabuan, Tungkal Ilir, Tungkal Ulu, Mendahara, Rimbo Bujang, Tebo Ilir, Tebo Tengah, Tebo Ulu",MEI III,MAJU 1,N,AGT,SAMA,11,LEBIH PENDEK 1,,,,58
+100,JAMBI_05,"Jujuhan, Tanah Sepenggal, Tanah tumbuh, Rimbo Bujang",JUN I,SAMA,N,AGT,MUNDUR 1,8,LEBIH PENDEK >= 3,,,,58
+101,JAMBI_06,"Bathiin XXIV, Mersam, pamenang, Tabir, Limun, Pauh, Pelawan Singkut, Sarolangun, Tebo ilir",JUN I,SAMA,N,AGT,MUNDUR > 1,10,LEBIH PENDEK 2,,,,58
+102,JAMBI_07,"Pelepat Bangko, Jangkat, Muara Siau, Pamenang, Sungai Manau, Tabir, Batang Asai, Limun, Pauh, Sarolangun",JUN I,MAJU 1,BN,AGT,MUNDUR > 1,10,SAMA,,,,58
+103,JAMBI_08,"Pelepat, Rantau pandan, Tanah Tumbuh, Danau Kerinci, Gunung Raya, Sungai Manau, Tabir",MEI III,MAJU 1,N,AGT,MUNDUR 1,11,SAMA,,,,58
+104,JAMBI_09,"Pelepat, Rantau Pandan,Tanah Tumbuh,Danau Kerinci,Gunung Raya, Jangkat, Muara Siau, Tabir",MEI I,MAJU 3,N,AGT,MUNDUR 1,13,LEBIH PANJANG 1,,,,58
+105,JAMBI_10,"Pelepat, Tanah Tumbuh, AIr Hangat, Danau Kerinci, Gunung Kerinci, Gunung Raya, Jangkat, Muara Siau, Sungai Manau Tabir",MEI I,MAJU 1,N,AGT,MUNDUR 1,13,LEBIH PENDEK >= 3,,,,58
+106,JAMBI_11,"Air Hangat, Danau Kerinci, Gunung Kerinci, Gunung Raya, Sitinjau Laut, Sungai Penuh",MEI I,SAMA,N,AGT,MUNDUR 1,13,LEBIH PENDEK >= 3,,,,58
+107,BENGKULU_01,Muko Muko bagian timur,MEI III,MAJU 2,BN,AGT,MUNDUR 1,9,LEBIH PANJANG >= 3,,,,58
+108,BENGKULU_02,Muko Muko bagian tengah,JUN II,SAMA,BN,JUL,SAMA,7,LEBIH PANJANG 1,,,,58
+109,BENGKULU_03,Muko Muko bagian barat,,,,,,,,N,JUL,MUNDUR 1,59
+110,BENGKULU_04,"Bengkulu Utara bagian timur laut, Lebong bagian utara, Muko Muko bagian tenggara",JUN II,SAMA,BN,JUL,SAMA,11,LEBIH PANJANG >= 3,,,,59
+111,BENGKULU_05,"Bengkulu Utara bagian barat, Muko Muko bagian barat daya",,,,,,,,N,JUL,MUNDUR 1,59
+112,BENGKULU_06,"Bengkulu Utara bagian tengah timur laut, Lebong bagian tengah, Muko Muko bagian tenggara",JUN II,MAJU 3,BN,JUL,SAMA,10,LEBIH PANJANG >= 3,,,,59
+113,BENGKULU_07,"Lebong bagian selatan, Rejang Lebong bagian utara",,,,,,,,N,AGT,MUNDUR 1,59
+114,BENGKULU_08,"Bengkulu Utara bagian timur, Lebong bagian barat",,,,,,,,N,AGT,MUNDUR 1,59
+115,BENGKULU_09,"Bengkulu Tengah bagian utara, Bengkulu Utara bagian selatan, Kepahiang bagian barat laut, Lebong bagian barat daya, Rejang Lebong bagian barat",,,,,,,,BN,JUL,SAMA,59
+116,BENGKULU_10,"Bengkulu Tengah bagian tenggara, Kepahiang bagian barat laut, Rejang Lebong bagian timur, Seluma bagian timur laut",,,,,,,,N,JUL,SAMA,59
+117,BENGKULU_11,"Bengkulu Tengah bagian selatan, Kota Bengkulu, Seluma bagian barat laut",,,,,,,,BN,AGT,MUNDUR 1,59
+118,BENGKULU_12,"Kepahiang bagian selatan, Rejang Lebong bagian selatan, Seluma bagian timur",JUN I,SAMA,BN,AGT,SAMA,8,LEBIH PENDEK >= 3,,,,59
+119,BENGKULU_13,Seluma bagian tengah,JUN I,MAJU 1,BN,AGT,MUNDUR 1,8,LEBIH PANJANG 2,,,,59
+120,BENGKULU_14,Seluma bagian barat,MEI III,MAJU 2,BN,JUL,MUNDUR 1,9,LEBIH PANJANG >= 3,,,,59
+121,BENGKULU_15,"Bengkulu Selatan bagian barat, Kaur bagian barat laut, Seluma bagian barat daya",JUN I,MAJU 1,BN,JUL,MUNDUR 1,8,LEBIH PANJANG 2,,,,60
+122,BENGKULU_16,Kaur bagian barat,JUN I,MAJU 1,BN,JUL,MUNDUR 1,8,LEBIH PANJANG 2,,,,60
+123,BENGKULU_17,"Bengkulu Selatan bagaian timur, Kaur bagian timur, Seluma bagian tenggara",JUN I,MAJU 1,BN,JUL,SAMA,11,LEBIH PANJANG >= 3,,,,60
+124,BENGKULU_18,Pulau Enggano Bengkulu utara,,,,,,,,BN,JUL,SAMA,60
+125,SUMSEL_01,"Kota Palembang bagian barat, Musi Banyuasin bagian selatan, Banyuasin bagian barat, Pali bagian timur, Muara Enim bagian utara, Ogan Ilir bagian utara",MEI III,MAJU 2,BN,JUL,MAJU 1,14,LEBIH PANJANG >= 3,,,,60
+126,SUMSEL_02,"Muara Enim bagian timur, Sebagian besar OI, OKI bagian barat, Prabumulih bagian timur, Sebagian kecil OKU bagian timur, Sebagian kecil OKU Timur",MEI III,SAMA,BN,AGT,SAMA,13,LEBIH PENDEK 1,,,,60
+127,SUMSEL_03,"Banyuasin bagian timur, Sebagian besar Kota Palembang, OKI bagian utara, Sebagian kecil OI bagian utara",JUN I,MAJU 1,BN,AGT,SAMA,12,SAMA,,,,60
+128,SUMSEL_04,"Sebagian besar Musi Banyuasin, Banyuasin bagian barat",MEI III,MAJU 2,BN,AGT,SAMA,13,LEBIH PANJANG 2,,,,60
+129,SUMSEL_05,OKI bagian timur,JUN I,MAJU 1,BN,AGT,SAMA,12,SAMA,,,,60
+130,SUMSEL_06,"Kota Prabumulih bagian barat, Sebagian besar Muara Enim, Sebagian besar Lahat bagian timur, Sebagian PALI bagian selatan hingga barat, Sebagian kecil Musi Banyuasin bagian selatan, Sebagian Musi Rawas bagian timur, Sebagian Musi Rawas bagian timur",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,60
+131,SUMSEL_07,"Seluruh wilayah Musi Rawas Utara, Seluruh wilayah Kota Lubuk Linggau, Sebagian besar wilayah Musi Rawas , Sebagian Musi Banyuasin bagian barat",JUN I,MAJU 2,BN,AGT,SAMA,8,LEBIH PENDEK 1,,,,61
+132,SUMSEL_08,"OKU Selatan bagian barat, OKU bagian selatan, Muara Enim bagian selatan, Lahat bagian selatan",JUN II,SAMA,BN,AGT,SAMA,7,LEBIH PENDEK >= 3,,,,61
+133,SUMSEL_09,"Sebagian besar Empat Lawang, Sebagian kecil lahat bagian selatan",MEI III,MAJU 1,N,AGT,SAMA,13,LEBIH PANJANG 1,,,,61
+134,SUMSEL_10,"Banyuasin bagian utara, OKI bagian utara",JUN II,SAMA,BN,AGT,SAMA,11,SAMA,,,,61
+135,SUMSEL_11,"OKI bagian barat, Sebagain besar OKU Timur",JUN I,SAMA,N,JUL,MAJU 1,13,SAMA,,,,61
+136,SUMSEL_12,"OKI bagian selatan, OKU bagian selatan",MEI I,MAJU 1,BN,AGT,SAMA,15,LEBIH PENDEK 2,,,,61
+137,SUMSEL_13,"Sebagian besar Kota Pagar Alam, Sebagian Lahat bagian selatan dan barat, Sebagian kecil Musi Rawas bagian selatan, Sebagian kecil Empat Lawang bagian timur",JUN I,SAMA,BN,AGT,MUNDUR > 1,10,LEBIH PENDEK 2,,,,61
+138,SUMSEL_14,"OKU bagian selatan, OKU Selatan bagian timur, Sebagian kecil OKU Timur bagian selatan",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,61
+139,BABEL_01,Bangka Barat bagian utara,JUN II,MAJU > 3,BN,AGT,MAJU 1,11,LEBIH PANJANG >= 3,,,,61
+140,BABEL_02,"Bangka bagian utara, Bangka Barat bagian timur",JUN II,MAJU > 3,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,61
+141,BABEL_03,"Bangka bagian selatan, Kota Pangkalpinang, Bangka Tengah bagian utara",JUN I,SAMA,BN,AGT,MAJU 1,12,LEBIH PENDEK 1,,,,61
+142,BABEL_04,"Bangka Barat bagian selatan, Bangka bagian barat daya, Bangka Tengah bagian barat, sebagian besar Bangka Selatan",JUN II,MAJU 1,BN,AGT,MAJU 1,11,SAMA,,,,61
+143,BABEL_05,"Bangka Tengah bagian tenggara, sebagian Bangka Selatan bagian timur",JUN II,MAJU 1,BN,AGT,MAJU 1,11,SAMA,,,,62
+144,BABEL_06,"Belitung, Belitung Timur",JUN I,MAJU 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,62
+145,LAMPUNG_01,"Lampung Selatan bagian selatan (Panengahan, Kalianda, Palas, Sidomulyo, Katibung, Tanjung Bintang bag selatan) dan Lampung Timur bagian selatan (sebagian besar Jabung dan Labuhan Maringgai bagian tengah hingga selatan)",MEI I,MAJU 1,BN,AGT,MAJU 1,19,LEBIH PANJANG 1,,,,62
+146,LAMPUNG_02,"Lampung Tengah bagian timur (Seputih Mataram, Seputih Surabaya, Seputih Banyak, Rumbia), Lampung Timur bagian tengah hingga utara (Raman Utara, Purbolinggo, sebagian besar Sukadana, Way Jepara, Labuhan Maringgai bagian tengah hingga utara) dan Tulang Bawang bagian selatan (Menggala bag tengah hingga selatan)",MEI I,MAJU 1,BN,AGT,MAJU 1,19,LEBIH PANJANG 2,,,,62
+147,LAMPUNG_03,Sebagian besar Mesuji dan Tulang Bawang bagian utara (Menggala bag tengah hingga utara),MEI I,SAMA,BN,AGT,MAJU 1,19,LEBIH PANJANG 1,,,,62
+148,LAMPUNG_04,"Lampung Tengah bagian tengah (Terbanggi Besar, Seputih Raman, Seputih Mataram bagian barat), sebagian kecil Lampung Timur bagian barat (Batanghari Nuban), Lampung Utara bagian tengah hingga timur (Kotabumi bagian tengah hingga utara, Abung Timur, Sungkai Selatan, Sungkai Utara bagian timur), sebagian kecil Mesuji bagian timur, sebagian kecil Tulang",MEI III,MAJU 1,N,SEP,MUNDUR 1,16,LEBIH PANJANG 1,,,,62
+149,LAMPUNG_05,"Kota Bandar Lampung, Kota Metro, Lampung Selatan bagian utara (Tanjung Bintang, Natar), Lampung Tengah bagian tengah (Trimurjo, Punggur, Gunung Sugih, Bangun Rejo bag timur, Terbanggi besar bagian barat dan Padang Ratu bag timur), Lampung Timur bagian timur (Metro Kibang, Batanghari, Bantul, Pekalongan, Sekampung, sebagian kecil Sukadana bagian barat), Lampung Utara (sebagian kecil Abung Selatan bagian selatan) dan Pesawaran (sebagian kecil Gedong Tataan bagian utara hingga timur)",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,63
+150,LAMPUNG_06,"Sebagian kecil Kota Bandar Lampung (Teluk Betung Barat), Lampung Tengah (Kalirejo bagian selatan), Tanggamus bagian tengah hingga selatan (Talang Padang, Pardasuka, Cukuh Balak), sebagian besar Pesawaran (Padang Cermin, Kedongdong, sebagian besar Gedong Tataan) dan Pringsewu (Gading Rejo, Pringsewu, Pagelaran, Sukoharjo)",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,63
+151,LAMPUNG_07,"Lampung Tengah bagian barat (sebagian besar Kaliorejo, Bangun Rejo bagian barat, Padang Ratu, Abung Selatan bagian selatan, Kotabumi bagian tengah hingga selatan,",MEI II,SAMA,N,SEP,MUNDUR 1,18,SAMA,,,,63
+152,LAMPUNG_08,"Lampung Utara (sebagian besar Sungkai Utara), Way Kanan (Bahuga bagian barat, Blambangan Umpu, Kasui, baradatu, sebagian besar Banjit)",JUN I,SAMA,BN,AGT,SAMA,12,LEBIH PENDEK 2,,,,64
+153,LAMPUNG_09,"Lampung Barat (Danau Ranau, Balik Bukit, Belalau, Sekincau, Sumber Jaya), Lampung Utara (Bukit Kemuning dan sebagian Tanjung Raja bagian barat), Tanggamus (sebagian kecil Pulau Panggung bagian utara), Way Kanan (sebagian besar Banjit), Ogan Komering Ulu Selatan",JUN I,SAMA,BN,AGT,SAMA,12,LEBIH PENDEK 1,,,,64
+154,LAMPUNG_10,"Lampung Barat (sebagian kecil Balik Bukit bagian barat), Pesisir Barat (Pesisir Utara dan Pesisir Tengah), Ogan Komering Ulu Selatan",JUN II,SAMA,N,AGT,MUNDUR 1,9,LEBIH PENDEK 1,,,,64
+155,LAMPUNG_11,"Lampung Barat (sebagian Belalau bagian barat), Pesisir Barat (Pesisir Selatan bagian utara).",JUN II,SAMA,N,JUL,SAMA,9,LEBIH PENDEK 1,,,,64
+156,LAMPUNG_12,"Lampung Barat (Belalau dan Sumber Jaya bagian barat), Pesisir Barat (Pesisir Selatan bagian tenggah hingga selatan), Tanggamus (Kota Agung, Wonosobo, Pulau Panggung bagian barat).",MEI III,SAMA,N,JUL,SAMA,11,LEBIH PENDEK 1,,,,64
+157,BANTENDKI_01,"Kab. Pandeglang (Cibaliung, Cibitung, Cigeulis, Cimanggu, Panimbang, Sumur)",MEI I,MAJU 3,BN,AGT,MAJU 1,19,LEBIH PANJANG >= 3,,,,64
+158,BANTENDKI_02,"Kab. Lebak (Angsana, Cikedal, Cikeusik, Cisata, Pagelaran, Sukaresmi, Bojong, Carita, Cimanuk,",MEI II,SAMA,BN,AGT,SAMA,15,LEBIH PENDEK 1,,,,64
+159,BANTENDKI_03,"Kec. Malingping, Bayah bagian selatan, Cihara bagian selatan, Cijaku bagian selatan, Cilograng bagian selatan, Panggarangan bagian selatan",MEI II,MAJU 3,BN,JUL,MAJU 1,18,LEBIH PANJANG >= 3,,,,65
+160,BANTENDKI_04,"Kab. Pandeglang (Sobang), dan Kab. Lebak (Cigemblong, Bayah bagian utara, Cihara bagian utara, Cilograng bagian utara, Cirinten bagian selatan, Lebak Gedong bagian selatan, Leuwidamar bagian Selatan, Panggarangan bagian utara, Cijaku bagian timur)",MEI III,MAJU 2,BN,AGT,SAMA,13,LEBIH PANJANG >= 3,,,,65
+161,BANTENDKI_05,"Kab. Lebak (Gunung Kencana, Muncang, Rangkas Bitung, Curug Bitung, Cipanas, Bojongmanik, CIleles bagian timur, Banjarsari bagian timur, Cijaku bagian utara, Lebak Gedong bagian utara, Leuwidamar bagian utara, Cirinten bagian utara, Cikulur bagian selatan, Maja bagian selatan)",MEI III,MAJU 2,N,JUL,MAJU 1,13,LEBIH PANJANG 2,,,,65
+162,BANTENDKI_06,"Kab. Pandeglang (Kaduhejo, Labuhan, Pulosari, Cadasari bagian barat, Cimanuk bagian utara, Cipeucang bagian utara, Cisata, Jiput bagian utara, Kaduhejo, Karang Tanjung bagian barat ,Labuhan, Majasari, Mandalawangi, Menes, Pandeglang bagian barat, Pulosari, Saketi) dan Kab. Serang (Anyer bagian Selatan, Cinangka,",JUN I,MAJU 1,BN,AGT,SAMA,13,LEBIH PANJANG 2,,,,65
+163,BANTENDKI_07,"Kab.Pandeglang (Banjar, Cadasari bagian timur, Karang Tanjung bagian timur, Koroncong, Pandeglang bagian timur, Warung Gunung), Kab. Lebak (Cikulur bagian utara, Warung Gunung), Kab. Serang (Baros), Kota Serang (Baros)",JUN I,MAJU 1,BN,AGT,SAMA,13,LEBIH PANJANG >= 3,,,,66
+164,BANTENDKI_08,"Kota Cilegon (Cilegon, Citangkil, Ciwadan, Gerogol, Jombang, Pulomerak, Purwakarta, Pulomerak), Kab. Serang (Bojonegara, Kramatwatu, Puloampel, Waringinkurung bagian utara), Kab. Lebak (Cibeber)",APR II,SAMA,N,AGT,MAJU 1,21,LEBIH PENDEK 1,,,,66
+165,BANTENDKI_09,"Kota Serang (Kasemen, Pontang, Serang, Taktakan bagian utara), Kab. Serang (Ciruas, Kasemen, Pontang)",MAR I,MAJU 1,BN,AGT,MAJU 1,29,LEBIH PANJANG 2,,,,66
+166,BANTENDKI_10,"Kota Cilegon (Cilegon, Citangkil, Ciwadan), Kota Serang (Cipacokjaya, Pabuaran, Taktakan, Walantaka), Kab. Serang (Bandung, Binuang, Carenang, Cikande, Cikeusal, Gunungsari, Kibin, Kragilan, Mancak, Pabuaran, Pamarayan, Petir, Tenjung Teja, Waringinkurung), Kab. Lebak (CIbadak, Kalanganyar)",MEI II,SAMA,BN,AGT,SAMA,14,LEBIH PENDEK 2,,,,66
+167,BANTENDKI_11,"Kab. Lebak (Maja), Kab. Serang (Jawilan, Kopo), Kab. Tangerang (Balaraja, Cikupa, Cisoka, Jambe, Jayanti, Legok, Panongan, Sindangjaya Bag. Selatan, Solear, Tigaraksa)",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,66
+168,BANTENDKI_12,"Kota Tangerang (Cibodas, Ciledug, Cipondoh, Jatiuwung, Karangtengah, Karawaci, Pinang, Tangerang), Kota Tangerang Selatan (Ciputat, Pamulang, Pondokaren, Serpong, Serpong Utara, Setu), Kab. Tangerang (Cisauk, Curug, Pagedangan)",MEI I,MAJU 1,BN,AGT,SAMA,15,LEBIH PENDEK 1,,,,67
+169,BANTENDKI_13,"Kota Tangerang (Batuceper, Benda, Periuk), Kab. Serang (Carenang, Tanara, Tirtayasa), Kab. Tangerang (Gunungkaler, Kemiri, Kosambi, Kresek, Kronjo, Mauk, Mekarbaru, Pakuhaji, Pasar Kemis, Rajeg, Sepatan, Sepatan Timur, Sindangjaya, Sukadiri, Sukamulya, Teluknaga)",MAR I,MAJU 1,BN,AGT,MAJU 1,30,LEBIH PANJANG 2,,,,67
+170,BANTENDKI_14,"Adm. Kepulauan Seribu (Kep. Seribu Utara, Kep. Seribu Selatan), Jakarta Barat (Cengkareng, Grogol Petamburan, Kalideres, Tamansari, Tambora), Jakarta Pusat (Gambir, Kemayoran, Sawah Besar), Jakarta Timur (Cakung, Duren Sawit), Jakarta Utara (Cilincing, Kelapa Gading, Koja, Pademangan, Penjaringan, Tanjungpriok)",APR I,MAJU 1,N,AGT,MAJU 1,24,LEBIH PANJANG 1,,,,67
+171,BANTENDKI_15,"Jakarta Barat (Kebon Jeruk, Kembangan, Palmerah), Jakarta Pusat (Cempaka Putih, Johar Baru, Menteng, Senen, Tanah Abang ), Jakarta Timur (Jatinegara, Makasar, Pulogadung, Matraman), Jakarta Selatan (Kebayoran Lama, Pesanggrahan, Setia Budi, Tebet)",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,67
+172,BANTENDKI_16,"Jakarta Selatan (Cilandak, Kebayoran Baru, Mampangprapatan, Pancoran, Jagaraksa,",MEI II,MAJU 1,BN,AGT,SAMA,14,LEBIH PENDEK 1,,,,67
+173,JABAR_01,"Bekasi bagian utara, Karawang bagian utara, Kota Bekasi bagian utara",MAR II,SAMA,BN,AGT,SAMA,29,LEBIH PANJANG >= 3,,,,68
+174,JABAR_02,"Bekasi bagian tengah, Karawang bagian tengah, Kota Bekasi bagian tenggara, sebagian kecil Purwakarta bagian timur laut",APR I,MAJU 2,BN,AGT,SAMA,22,LEBIH PANJANG 2,,,,68
+175,JABAR_03,"Indramayu bagian barat laut, sebagian kecil Karawang bagian timur, Subang bagian utara",APR III,MUNDUR 1,BN,AGT,SAMA,20,LEBIH PENDEK 1,,,,68
+176,JABAR_04,"Indramayu bagian tengah dan timur laut, sebagian kecil Subang bagian timur",APR III,SAMA,N,SEP,MUNDUR 1,22,LEBIH PANJANG 2,,,,68
+177,JABAR_05,"Sebagian kecil Cirebon bagian utara, Indramayu bagian tenggara",APR III,SAMA,N,AGT,SAMA,20,SAMA,,,,68
+178,JABAR_06,"Bekasi barat daya, sebagian Bogor bagian timur, sebagian kecil Cianjur bagian utara, sebagian kecil Karawang bagian barat daya, Kota Bekasi bagian selatan, sebagian besar Kota Depok",MEI II,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 1,,,,68
+179,JABAR_07,"Bekasi bagian selatan, sebagian kecil Karawang bagian selatan, Purwakarta bagian timur laut, Subang bagian tengah",MEI I,MAJU 1,BN,AGT,SAMA,15,LEBIH PENDEK 1,,,,68
+180,JABAR_08,"Cirebon bagian utara, Indramayu bagian selatan, sebagian kecil Majalengka bagian timur laut, sebagian kecil Subang bagian timur",MEI I,SAMA,BN,AGT,SAMA,19,SAMA,,,,68
+181,JABAR_09,Bogor bagian barat laut,JUN II,MAJU 1,BN,AGT,SAMA,11,LEBIH PANJANG 2,,,,68
+182,JABAR_10,"Sebagian kecil Bogor bagian utara dan sebagian Bogor bagian timur, sebagian kecil Kota Depok bagian selatan",JUN I,MAJU 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,69
+183,JABAR_11,"Bandung Barat bagian barat laut, sebagian kecil Bogor bagian timur, Cianjur bagian utara, Karawang bagian barat daya, Purwakarta bagian barat",MEI III,SAMA,BN,AGT,SAMA,13,SAMA,,,,69
+184,JABAR_12,"Purwakarta bagian tengah dan tenggara, sebagian kecil Subang bagian selatan",MEI II,MAJU > 3,BN,AGT,SAMA,14,LEBIH PANJANG >= 3,,,,69
+185,JABAR_13,"Sebagian kecil Bandung bagian utara, sebagian kecil Bandung Barat bagian timur laut, sebagian kecil Indramayu bagian barat daya, Subang bagian selatan, sebagian besar Sumedang",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,69
+186,JABAR_14,"Cirebon bagian tengah, sebagian kecil Indramayu bagian selatan, Kota Cirebon bagian tengah, Majalengka bagian utara, sebagian kecil Sumedang bagian timur laut",MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 1,,,,69
+187,JABAR_15,Sebagian kecil Bogor bagian barat,JUN II,MAJU 2,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,69
+188,JABAR_16,"Bogor bagian barat daya dan tengah, sebagian besar Kota Bogor, sebagian kecil Sukabumi bagian utara",,,,,,,,BN,AGT,SAMA,69
+189,JABAR_17,"Sebagian kecil Bogor bagian selatan, sebagian kecil Cianjur bagian barat laut, Sukabumi bagian timur laut",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,69
+190,JABAR_18,"Cianjur bagian tengah, sebagian kecil Sukabumi bagian tengah",JUN I,SAMA,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,69
+191,JABAR_19,"Sebagian kecil Bandung bagian barat, Bandung Barat bagian selatan, sebagian kecil Cianjur bagian tengah",MEI III,MAJU 1,BN,JUL,MAJU 1,13,LEBIH PANJANG 1,,,,70
+192,JABAR_20,"Bandung, Bandung Barat bagian timur, Kota Bandung, Kota Cimahi, sebagian kecil Sumedang bagian barat daya",JUN I,MUNDUR 2,BN,AGT,SAMA,14,LEBIH PENDEK 2,,,,70
+193,JABAR_21,"Sebagian kecil Bandung bagian tengah dan timur, Garut bagian barat laut, sebagian kecil Sumedang bagian selatan",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,70
+194,JABAR_22,"Ciamis bagian utara, sebagian kecil Cirebon bagian tenggara, Garut bagian timur laut, sebagian besar Kuningan, Majalengka bagian selatan, Sumedang bagian tenggara, Tasikmalaya bagian utara",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,70
+195,JABAR_23,"Cirebon bagian selatan, Kuningan bagian barat, Majalengka bagian tengah, sebagian kecil Sumedang bagian timur",MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 2,,,,70
+196,JABAR_24,Cirebon bagian timur,MEI II,MUNDUR 1,N,AGT,SAMA,19,SAMA,,,,70
+197,JABAR_25,Sukabumi bagian barat laut,JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,70
+198,JABAR_26,"Kota Sukabumi, Sukabumi bagian utara",JUN I,SAMA,BN,JUL,MAJU 1,14,LEBIH PANJANG 1,,,,70
+199,JABAR_27,Sukabumi bagian tengah,MEI II,MAJU 2,BN,AGT,SAMA,15,LEBIH PANJANG 2,,,,70
+200,JABAR_28,"Bandung bagian barat daya, sebagian kecil Bandung Barat bagian barat daya, Cianjur bagian tengah",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,70
+201,JABAR_29,"Bandung bagian tenggara, sebagian kecil Garut bagian barat",MEI III,SAMA,BN,AGT,SAMA,15,LEBIH PANJANG 1,,,,71
+202,JABAR_30,"Sebagian kecil Ciamis bagian utara, Garut bagian timur, Tasikmalaya bagian utara",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+203,JABAR_31,"Ciamis bagian tengah, sebagian kecil Kuningan bagian selatan",MEI II,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 1,,,,71
+204,JABAR_32,Sukabumi bagian tengah,MEI III,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+205,JABAR_33,Sukabumi bagian barat daya,MEI II,MAJU 3,BN,JUL,MAJU 1,18,LEBIH PANJANG >= 3,,,,71
+206,JABAR_34,"Cianjur bagian selatan, sebagian kecil Garut bagian barat daya, Sukabumi bagian tenggara",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+207,JABAR_35,"Sebagian kecil Bandung bagian selatan dan tenggara, Cianjur bagian tenggara, Garut bagian barat daya",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+208,JABAR_36,"Sebagian kecil Garut bagian selatan, sebagian kecil Tasikmalaya bagian barat",JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,71
+209,JABAR_37,"Garut bagian tenggara, Tasikmalaya bagian barat daya dan tengah",JUN I,MAJU > 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,71
+210,JABAR_38,"Sebagian kecil Ciamis bagian barat, Kota Tasikmalaya, Tasikmalaya bagian tengah",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+211,JABAR_39,"Ciamis bagian barat daya, Kota Banjar bagian barat, Pangandaran bagian barat laut, sebagian kecil Tasikmalaya bagian timur",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,71
+212,JABAR_40,"Pangandaran bagian barat, Tasikmalaya bagian tenggara",JUN I,MAJU > 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,71
+213,JABAR_41,"Kota Banjar bagian timur, Ciamis bagian tenggara, Pangandaran bagian timur",MEI I,MAJU 3,BN,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,72
+214,JATENG_01,"Brebes bagian utara, Kota Tegal, Tegal bagian utara",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PENDEK 1,,,,72
+215,JATENG_02,"Brebes bagian tengah, Tegal Tengah dan Barat Daya",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG 2,,,,72
+216,JATENG_03,"Brebes bagian selatan, Cilacap bagian utara",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+217,JATENG_04,Cilacap bagian barat laut dan barat,MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+218,JATENG_05,"Banyumas bagian barat daya, Cilacap bagian timur",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+219,JATENG_06,Cilacap bagian barat daya dan barat,MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+220,JATENG_07,Cilacap bagian selatan dan Pulau Nusakambangan,MEI II,MAJU > 3,BN,AGT,SAMA,14,LEBIH PANJANG >= 3,,,,72
+221,JATENG_08,"Banjarnegara bagian barat daya, Banyumas bagian selatan, Cilacap bagian timur, Kebumen bagian barat",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+222,JATENG_09,"Banyumas bagian tengah, Purbalingga bagian barat",JUN II,SAMA,BN,AGT,SAMA,11,LEBIH PANJANG 1,,,,72
+223,JATENG_10,"Banyumas bagian utara, Brebes bagian tenggara, Pemalang bagian barat daya, Purbalingga bagian barat laut, Tegal bagian selatan",JUN II,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,72
+224,JATENG_11,"Sebagian Kecil Pekalongan Barat, Pemalang bagian tengah, Tegal bagian timur",MEI II,MAJU 2,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,72
+225,JATENG_12,"Kota Pekalongan, Pekalongan bagian utara, Pemalang bagian utara, Tegal bagian timur laut",MEI I,MUNDUR 1,N,AGT,SAMA,19,LEBIH PENDEK 2,,,,73
+226,JATENG_13,"Sebagian Kecil Batang Barat Daya, Pekalongan bagian tengah, Pemalang bagian timur laut",MEI I,MAJU 1,N,JUL,MAJU 1,18,LEBIH PANJANG 1,,,,73
+227,JATENG_14,"Banjarnegara bagian barat laut, Pekalongan bagian selatan, Pemalang bagian selatan, Purbalingga bagian utara",JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,73
+228,JATENG_15,"Banjarnegara bagian barat, Sebagian Kecil Banyumas bagian timur, Purbalingga bagian selatan",JUN II,SAMA,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,73
+229,JATENG_16,"Banjarnegara Bagian Selatan, Kebumen bagian utara, Sebagian Kecil Wonosobo bagian barat laut",JUN II,SAMA,BN,AGT,SAMA,11,SAMA,,,,73
+230,JATENG_17,"Sebagian Kecil Banyumas bagian tenggara, Cilacap bagian timur, Sebagian Besar Wilayah Kebumen",MEI I,MAJU 1,BN,AGT,SAMA,16,LEBIH PANJANG 2,,,,73
+231,JATENG_18,"Purworejo bagian selatan, Kebumen bagian timur",APR III,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 1,,,,73
+232,JATENG_19,"Sebagian kecil Kebumen bagian timur, Purworejo bagian barat laut, sebagian Wonosobo bagian barat daya",MEI III,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 1,,,,73
+233,JATENG_20,"Sebagian Banjarnegara bagian tenggara, sebagian kecil Kebumen bagian timur laut, sebagian Wonosobo bagian Tengah",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,73
+234,JATENG_21,"Sebagian Banjarnegara bagian timur laut, sebagian Temanggung bagian barat, Wonosobo bagian utara",MEI III,MAJU 2,BN,AGT,SAMA,13,LEBIH PANJANG 2,,,,73
+235,JATENG_22,"Batang bagian selatan, Kendal bagian barat daya, sebagian Pekalongan bagian tengah, sebagian kecil Temanggung Utara",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PANJANG 1,,,,74
+236,JATENG_23,Sebagian besar Batang bagian utara,MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 1,,,,74
+237,JATENG_24,"Sebagian Batang bagian timur laut, sebagian Demak bagian barat, Kendal bagian utara, Kota Semarang bagian utara",APR II,MAJU 1,BN,AGT,SAMA,21,LEBIH PANJANG 2,,,,74
+238,JATENG_25,"Sebagian Kendal bagian selatan, sebagian Temanggung bagian utara",MEI II,MAJU 2,BN,AGT,SAMA,16,LEBIH PANJANG 2,,,,74
+239,JATENG_26,"Sebagian Magelang bagian barat laut, Temanggung bagian barat daya, Wonosobo bagian timur",MEI III,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 1,,,,74
+240,JATENG_27,"Sebagian Magelang bagian barat daya, Purworejo bagian timur laut",MEI II,SAMA,BN,AGT,SAMA,16,LEBIH PANJANG 1,,,,74
+241,JATENG_28,"Kota Magelang, sebagian besar Magelang, sebagian kecil Wonosobo bagian tenggara",MEI II,MAJU 2,BN,AGT,SAMA,16,LEBIH PANJANG 2,,,,74
+242,JATENG_29,"Magelang bagian Timur laut, Semarang sebagian kecil wilayah barat, Temanggung bagian tenggara",MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 2,,,,74
+243,JATENG_30,"Kendal bagian tenggara, Kota Semarang Bagian barat daya, Semarang bagian barat laut, Temanggung sebagian kecil timur laut",MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 2,,,,74
+244,JATENG_31,"Sebagian kecil Boyolali bagian barat laut, Demak bagian barat daya, Grobogan bagian timur, kota salatiga bagian utara, kotaSemarang bagian timur, Semarang bagian wilayah utara",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,74
+245,JATENG_32,"Sebagian kecil Boyolali bagian barat, Magelang bagian timur, sebagian besar Kota Salatiga",MEI II,MAJU 1,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,75
+246,JATENG_33,"Boyolali bagian selatan, Klaten bagian utara",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,75
+247,JATENG_34,"Sebagian besar wilayah Klaten dan Sukoharjo, Wonogiri bagian barat laut",MEI I,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 1,,,,75
+248,JATENG_35,Wonogiri bagian tengah,MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,75
+249,JATENG_36,Sebagian wilayah selatan Wonogiri,APR III,SAMA,BN,AGT,SAMA,21,LEBIH PANJANG 2,,,,75
+250,JATENG_37,"sebagian wilayah utara Kab. Wonogiri, sebagian wilayah Kab. Karanganyar",MEI I,SAMA,BN,AGT,SAMA,17,SAMA,,,,75
+251,JATENG_38,"sebagian wilayah timur laut Kab. Wonogiri, sebagian wilayah timur Kab. Karanganyar",MEI I,SAMA,BN,JUL,MAJU 1,19,LEBIH PANJANG 2,,,,75
+252,JATENG_39,Kota Surakarta; sebagian besar Kab. Sragen; sebagian wilayah utara Kab. Sukoharjo; sebagian kecil wilayah tenggara Kab. Boyolali,MEI I,SAMA,BN,JUL,MAJU 1,19,LEBIH PANJANG 2,,,,75
+253,JATENG_40,sebagian wilayah barat daya Kab. Sragen; sebagian wilayah Kab. Boyolali; sebagian wilayah tenggara Kab. Semarang,MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,75
+254,JATENG_41,sebagian wilayah utara Kab. Sragen; sebagian wilayah timur laut Kab. Boyolali; sebagian wilayah selatan Kab. Grobogan,MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,75
+255,JATENG_42,sebagian wilayah barat Kab. Grobogan,MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,75
+256,JATENG_43,"Sebagian besar Demak, Kudus bagian selatan, Sebagian Kecil Pati bagian barat daya",APR III,SAMA,BN,JUL,MAJU 1,20,LEBIH PANJANG 2,,,,75
+257,JATENG_44,"sebagian kecil Demak bagian barat daya, Jepara bagian barat",APR I,MAJU 2,BN,AGT,SAMA,22,LEBIH PANJANG >= 3,,,,76
+258,JATENG_45,Sebagian kecil Jepara dan Pati bagian utara,MEI I,SAMA,BN,AGT,MAJU 1,20,SAMA,,,,76
+259,JATENG_46,"sebagian kecil Jepara bagian timur, Kudus bagian utara, dan Pati bagian barat laut",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,76
+260,JATENG_47,"Pati bagian selatan, Sebagian kecil Rembang bagian barat",APR I,MAJU 2,N,AGT,SAMA,22,LEBIH PANJANG 2,,,,76
+261,JATENG_48,"Pati bagian timur, Rembang bagian barat laut",APR I,MAJU 1,BN,AGT,MAJU 1,25,LEBIH PANJANG >= 3,,,,76
+262,JATENG_49,Rembang bagian timur laut,APR I,MAJU 1,N,JUL,MAJU > 1,24,LEBIH PANJANG 2,,,,76
+263,JATENG_50,"Blora bagian utara, Rembang bagian selatan. Pati bagian selatan, sebagian kecil wilayah Grobogan bagian timur laut",APR I,MAJU 2,BN,AGT,SAMA,22,LEBIH PANJANG >= 3,,,,76
+264,JATENG_51,Blora bagian barat dan sebagian kecil wilayah Grobogan bagian timur laut,MEI I,SAMA,BN,JUL,MAJU 1,19,LEBIH PANJANG 2,,,,76
+265,JATENG_52,Grobogan bagian tenggara,MEI I,SAMA,BN,JUL,MAJU 1,19,LEBIH PANJANG 2,,,,76
+266,JATENG_53,Blora bagian timur,APR III,MAJU 1,BN,JUL,MAJU 1,20,LEBIH PANJANG 2,,,,76
+267,JATENG_54,Pulau Karimun Jawa,APR I,MAJU 1,BN,SEP,MUNDUR 1,22,LEBIH PANJANG 2,,,,76
+268,DIY_01,Kulon Progo bagian utara,MEI I,MAJU 1,BN,AGT,SAMA,17,LEBIH PANJANG 2,,,,76
+269,DIY_02,Sleman bagian utara dan tengah,MEI I,SAMA,N,AGT,SAMA,19,LEBIH PANJANG 2,,,,76
+270,DIY_03,"Kulon Progo bagian timur, Sleman bagian barat daya, Bantul bagian barat laut",APR III,SAMA,BN,AGT,SAMA,20,LEBIH PANJANG 1,,,,77
+271,DIY_04,"Sleman bagian barat, selatan dan timur, Kota Yogyakarta, Bantul bagian utara dan timur laut, Gunungkidul bagian barat laut",MEI I,MUNDUR 1,BN,AGT,SAMA,19,SAMA,,,,77
+272,DIY_05,"Gunungkidul bagian utara dan timur laut, Sleman bagian timur laut",APR III,SAMA,BN,AGT,SAMA,20,LEBIH PANJANG 1,,,,77
+273,DIY_06,Kulon Progo bagian barat dan selatan,APR III,SAMA,BN,AGT,SAMA,20,LEBIH PANJANG 2,,,,77
+274,DIY_07,"Bantul bagian tengah, barat, timur dan selatan, Kulon Progo bagian tenggara, Gunungkidul bagian barat daya",APR III,SAMA,BN,AGT,SAMA,20,LEBIH PANJANG 1,,,,77
+275,DIY_08,"Gunungkidul bagian tengah, timur, selatan dan barat",APR III,MAJU 1,BN,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,77
+276,JATIM_01,Bagian barat Pacitan,APR III,SAMA,BN,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,77
+277,JATIM_02,"Bagian utara Pacitan, sebagian Ponorogo, dan sebagian Trenggalek",APR III,MAJU 1,BN,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,77
+278,JATIM_03,"Bagian tenggara Pacitan, sebagian Ponorogo, dan sebagian Trenggalek",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,77
+279,JATIM_04,Bagian selatan Trenggalek,JUN II,MAJU 1,BN,AGT,SAMA,11,LEBIH PANJANG 2,,,,77
+280,JATIM_05,Sebagian Trenggalek dan bagian barat Tulungagung,MEI I,MUNDUR 1,BN,AGT,SAMA,19,SAMA,,,,77
+281,JATIM_06,"Sebagian besar Ponorogo, bagian barat daya Kabupaten/Kota Madiun, dan bagian selatan Magetan",APR III,SAMA,BN,AGT,SAMA,23,LEBIH PANJANG >= 3,,,,77
+282,JATIM_07,"Sebagian besar Magetan, sebagian Kabupaten/Kota Madiun, dan bagian selatan Ngawi",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,78
+283,JATIM_08,Bagian barat Ngawi,MEI I,MUNDUR 1,BN,JUL,MAJU 1,19,LEBIH PANJANG 1,,,,78
+284,JATIM_09,Bagian barat Bojonegoro dan selatan Tuban,APR III,SAMA,BN,JUL,MAJU 1,20,LEBIH PANJANG 1,,,,78
+285,JATIM_10,Bagian barat Tuban,APR II,SAMA,N,AGT,SAMA,22,LEBIH PANJANG 1,,,,78
+286,JATIM_11,Bagian tengah Tuban,APR III,MUNDUR 1,N,AGT,SAMA,23,LEBIH PANJANG 1,,,,78
+287,JATIM_12,Bagian barat Lamongan dan bagian timur Tuban-Bojonegoro,APR II,MAJU 1,N,AGT,SAMA,19,LEBIH PENDEK 1,,,,78
+288,JATIM_13,Bagian tenggara Bojonegoro dan sebagian Jombang-Lamongan-Nganjuk,MEI I,MUNDUR 1,BN,AGT,SAMA,17,LEBIH PENDEK 2,,,,78
+289,JATIM_14,Bagian utara Kabupaten Madiun dan sebagian Bojonegoro-Ngawi,MEI I,MUNDUR 1,BN,AGT,SAMA,19,SAMA,,,,78
+290,JATIM_15,Sebagian besar Nganjuk dan sebagian Kabupaten Madiun,APR III,SAMA,BN,AGT,SAMA,20,SAMA,,,,78
+291,JATIM_16,"Seluruh Kota Kediri, bagian barat Kabupaten Kediri, dan sebagian Kabupaten Nganjuk- Madiun-Ponorogo",MEI I,SAMA,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,78
+292,JATIM_17,"Bagian utara Trenggalek-Tulungagung, bagian timur Ponorogo, dan bagian barat Kabupaten Kediri",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,78
+293,JATIM_18,Sebagian Kabupaten Blitar-Kediri-Tulungagung,MEI II,MUNDUR 2,BN,AGT,SAMA,17,LEBIH PENDEK >= 3,,,,78
+294,JATIM_19,Bagian selatan Tulungagung dan bagian barat daya Kabupaten Blitar,MEI I,MUNDUR 1,BN,SEP,MUNDUR 1,21,LEBIH PANJANG 2,,,,79
+295,JATIM_20,Bagian barat daya Kabupaten Malang dan sebagian Kabupaten Blitar,APR III,SAMA,BN,SEP,MUNDUR 1,22,LEBIH PANJANG >= 3,,,,79
+296,JATIM_21,"Seluruh Kota Blitar, bagian utara Kabupaten Blitar, bagian timur Kabupaten Kediri, dan sebagian Kabupaten Malang",MEI III,MUNDUR 2,BN,AGT,SAMA,16,LEBIH PENDEK 2,,,,79
+297,JATIM_22,Bagian utara Kabupaten Kediri dan sebagian Nganjuk,MEI I,MUNDUR 1,BN,JUL,MAJU > 1,20,SAMA,,,,79
+298,JATIM_23,"Sebagian besar Jombang, sebagian Kabupaten Kediri, dan sebagian Kabupaten/Kota Mojokerto",MEI II,MUNDUR 2,BN,AGT,SAMA,18,LEBIH PENDEK 2,,,,79
+299,JATIM_24,Bagian tenggara Lamongan,MEI I,MUNDUR 1,BN,AGT,SAMA,19,LEBIH PENDEK 1,,,,79
+300,JATIM_25,Bagian utara Lamongan dan sebagian Gresik,MEI I,MUNDUR 2,BN,SEP,SAMA,23,SAMA,,,,79
+301,JATIM_26,Bagian utara Gresik dan sebagian Lamongan,APR III,MUNDUR 1,BN,AGT,MAJU 1,23,SAMA,,,,79
+302,JATIM_27,"Bagian selatan Gresik, bagian barat Kota Surabaya, dan sebagian Kabupaten Mojokerto",MEI I,MUNDUR 1,BN,JUL,MAJU 1,19,LEBIH PENDEK 2,,,,79
+303,JATIM_28,Sebagian besar Kota Surabaya dan bagian utara Sidoarjo,MEI III,MUNDUR 2,BN,AGT,MAJU 1,18,LEBIH PENDEK 2,,,,79
+304,JATIM_29,Sebagian Kota/Kabupaten Mojokerto dan sebagian Sidoarjo,MEI I,MUNDUR 1,BN,AGT,SAMA,20,LEBIH PENDEK 1,,,,79
+305,JATIM_30,Bagian selatan Jombang dan Kabupaten Mojokerto,MEI II,MUNDUR 1,BN,SEP,MUNDUR 1,18,SAMA,,,,79
+306,JATIM_31,Bagian selatan Kabupaten Mojokerto dan bagian barat Kabupaten Pasuruan,MEI II,SAMA,BN,SEP,SAMA,19,LEBIH PANJANG 1,,,,79
+307,JATIM_32,Bagian selatan Sidoarjo dan sebagian Kabupaten Pasuruan,MEI I,MUNDUR 1,BN,AGT,SAMA,19,LEBIH PENDEK >= 3,,,,79
+308,JATIM_33,Sebagian Kabupaten Malang dan sebagian Kabupaten Pasuruan,MEI III,MUNDUR 1,BN,AGT,MAJU 1,17,SAMA,,,,80
+309,JATIM_34,Seluruh Kota Batu dan sebagian Kabupaten Malang,MEI II,MUNDUR 2,BN,AGT,SAMA,18,LEBIH PENDEK 1,,,,80
+310,JATIM_35,Bagian barat Kabupaten Malang dan sebagian Kabupaten Blitar,MEI II,SAMA,BN,AGT,SAMA,16,SAMA,,,,80
+311,JATIM_36,"Seluruh Kota Malang, bagian tengah Kabupaten Malang, dan bagian timur laut Kabupaten Blitar",MEI I,SAMA,BN,AGT,SAMA,17,LEBIH PENDEK 1,,,,80
+312,JATIM_37,Bagian selatan Kabupaten Malang,MEI I,MAJU 3,BN,SEP,MUNDUR 1,17,LEBIH PANJANG 2,,,,80
+313,JATIM_38,Bagian tenggara Kabupaten Malang dan bagian barat daya Lumajang,JUN III,MAJU 2,BN,SEP,MUNDUR 1,12,LEBIH PANJANG >= 3,,,,80
+314,JATIM_39,Bagian barat Lumajang,JUN II,MUNDUR 1,BN,JUL,MAJU 1,16,LEBIH PANJANG >= 3,,,,80
+315,JATIM_40,Bagian timur Kabupaten Malang dan sebagian Kabupaten Pasuruan,MEI II,MUNDUR 1,BN,SEP,MUNDUR 1,17,LEBIH PENDEK 1,,,,80
+316,JATIM_41,Bagian tenggara Kabupaten Pasuruan dan bagian barat daya Kabupaten Probolinggo,MEI I,MUNDUR 1,BN,SEP,MUNDUR 1,20,LEBIH PENDEK 1,,,,80
+317,JATIM_42,"Seluruh Kota Pasuruan, sebagian Kabupaten Pasuruan, dan sebagian Kabupaten Probolinggo",APR II,SAMA,N,AGT,SAMA,24,SAMA,,,,80
+318,JATIM_43,Seluruh Kota Probolinggo dan bagian utara Kabupaten Probolinggo,APR I,SAMA,BN,AGT,MAJU 1,25,SAMA,,,,80
+319,JATIM_44,Bagian tenggara Kabupaten Probolinggo dan sebagian Lumajang,MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG 2,,,,80
+320,JATIM_45,"Bagian barat laut Jember, bagian timur laut Lumajang, dan sebagian Kabupaten Probolinggo",MEI II,MUNDUR 1,N,JUL,MAJU 1,15,LEBIH PENDEK 2,,,,81
+321,JATIM_46,Bagian barat daya Jember dan bagian tenggara Lumajang,APR III,SAMA,BN,AGT,SAMA,23,LEBIH PANJANG >= 3,,,,81
+322,JATIM_47,Bagian tenggara Jember,APR III,SAMA,N,JUL,MAJU 1,17,LEBIH PENDEK >= 3,,,,81
+323,JATIM_48,Bagian utara Jember dan sebagian Bondowoso,MEI I,MUNDUR 1,BN,AGT,SAMA,19,LEBIH PANJANG 1,,,,81
+324,JATIM_49,Bagian timur laut Jember dan sebagian Bondowoso,MEI I,MUNDUR 1,N,AGT,SAMA,19,SAMA,,,,81
+325,JATIM_50,Bagian selatan Bondowoso,MEI III,MUNDUR 3,N,AGT,SAMA,20,LEBIH PANJANG 1,,,,81
+326,JATIM_51,Bagian barat Bondowoso dan sebagian Situbondo,MEI I,MUNDUR 1,N,AGT,SAMA,22,LEBIH PANJANG 2,,,,81
+327,JATIM_52,Bagian timur Kabupaten Probolinggo dan bagian barat Situbondo,APR I,MAJU 1,BN,AGT,SAMA,24,LEBIH PANJANG 1,,,,81
+328,JATIM_53,Bagian utara Situbondo,APR I,MUNDUR 2,N,AGT,SAMA,25,LEBIH PENDEK 2,,,,81
+329,JATIM_54,Bagian utara Bondowoso dan sebagian Situbondo,APR III,SAMA,N,JUL,MAJU 1,21,SAMA,,,,81
+330,JATIM_55,Bagian timur Situbondo,APR I,MAJU 1,BN,AGT,MAJU 1,22,LEBIH PENDEK 2,,,,81
+331,JATIM_56,"Wilayah Wongsorejo, Banyuwangi",MEI II,MUNDUR 1,BN,SEP,SAMA,22,LEBIH PANJANG 1,,,,81
+332,JATIM_57,Bagian timur Bondowoso dan sebagian Banyuwangi,JUN II,MAJU > 3,BN,SEP,SAMA,16,LEBIH PANJANG >= 3,,,,81
+333,JATIM_58,"Wilayah Kalipuro, Banyuwangi",APR III,MAJU 2,BN,SEP,MAJU 1,23,LEBIH PANJANG >= 3,,,,81
+334,JATIM_59,Bagian timur Banyuwangi,APR II,MAJU 1,BN,AGT,MAJU 1,25,LEBIH PANJANG >= 3,,,,82
+335,JATIM_60,Bagian barat Banyuwangi,JUN II,MUNDUR 1,N,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,82
+336,JATIM_61,Bagian selatan Banyuwangi,APR II,SAMA,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,82
+337,JATIM_62,Bagian barat Bangkalan,MEI I,MAJU 1,BN,AGT,SAMA,22,LEBIH PANJANG >= 3,,,,82
+338,JATIM_63,Bagian utara Bangkalan,APR II,MAJU 1,BN,AGT,SAMA,24,LEBIH PANJANG >= 3,,,,82
+339,JATIM_64,Bagian tenggara Bangkalan dan bagian barat daya Sampang,MEI II,MUNDUR 2,N,JUL,MAJU 1,17,LEBIH PENDEK >= 3,,,,82
+340,JATIM_65,Bagian utara Sampang dan sebagian Bangkalan,APR I,MAJU 1,N,AGT,SAMA,21,LEBIH PENDEK 2,,,,82
+341,JATIM_66,Bagian timur laut Sampang,MEI I,MUNDUR 1,BN,AGT,SAMA,22,LEBIH PANJANG 1,,,,82
+342,JATIM_67,Bagian selatan Sampang dan bagian barat Pamekasan,APR III,SAMA,BN,AGT,SAMA,23,LEBIH PANJANG 2,,,,82
+343,JATIM_68,Bagian selatan Pamekasan dan Sumenep,APR III,SAMA,N,AGT,SAMA,23,LEBIH PANJANG 2,,,,82
+344,JATIM_69,Bagian utara Pamekasan dan sebagian Sumenep,MEI I,MUNDUR 1,BN,AGT,SAMA,22,LEBIH PANJANG 1,,,,82
+345,JATIM_70,Bagian tengah-utara Sumenep,MEI I,MUNDUR 1,N,AGT,MAJU 1,17,LEBIH PENDEK >= 3,,,,82
+346,JATIM_71,Bagian timur Sumenep,APR II,SAMA,N,AGT,MAJU 1,24,LEBIH PANJANG 1,,,,82
+347,JATIM_72,"Kepulauan Kangean, Sumenep",MEI I,SAMA,N,AGT,MAJU 1,17,LEBIH PENDEK >= 3,,,,83
+348,JATIM_73,"Kepulauan Masalembu, Sumenep",MEI III,MUNDUR 1,BN,AGT,MAJU 1,20,LEBIH PANJANG >= 3,,,,83
+349,JATIM_74,"Kepulauan Bawean, Gresik",MEI I,MAJU 1,BN,AGT,MAJU 1,19,LEBIH PANJANG 1,,,,83
+350,KALBAR_01,Ketapang bagian selatan,JUN II,MAJU > 3,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,83
+351,KALBAR_02,"Kayong Utara bagian barat, Ketapang bagian tengah, Kubu Raya bagian selatan, Melawi bagian barat",JUN II,MAJU > 3,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,83
+352,KALBAR_03,"Ketapang bagian utara dan Melawi bagian selatan, Kayong Utara bagian timur",JUN II,MAJU > 3,BN,AGT,SAMA,9,LEBIH PANJANG >= 3,,,,83
+353,KALBAR_04,"Kayong Utara bagian barat, sebagian kecil Kubu Raya bagian selatan",JUN II,MAJU > 3,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,83
+354,KALBAR_05,"Kapuas Hulu bagian timur, Melawi bagian barat, Sintang bagian barat",,,,,,,,BN,JUL,SAMA,83
+355,KALBAR_06,"Sanggau bagian selatan, Sekadau bagian selatan, Sebagian kecil Sintang, Sebagian kecil Ketapang bagian utara",,,,,,,,BN,AGT,MUNDUR 1,83
+356,KALBAR_07,"Sebagian kecil Ketapang bagian utara, Kubu Raya Bagian Barat, Landak bagian selatan, Sanggau bagian barat",,,,,,,,BN,AGT,MUNDUR 1,83
+357,KALBAR_08,"Kota Pontianak, sebagian kecil Kubu Raya bagian selatan, Landak bagian tengah, Mempawah bagian timur, sebagian kecil Sanggau",,,,,,,,BN,AGT,MUNDUR 1,83
+358,KALBAR_09,"Bengkayang Pesisir, Kota Singkawang Pesisir, Kubu Raya Pesisir, Mempawah Pesisir, Sambas Pesisir selatan",,,,,,,,BN,AGT,MUNDUR 1,84
+359,KALBAR_10,"Kapuas Hulu bagian tengah, Melawi bagian utara, Sintang bagian tengah",,,,,,,,BN,JUL,SAMA,84
+360,KALBAR_11,"Sebagian kecil Sekadau, Sintang bagian tengah, Kapuas Hulu barat",,,,,,,,BN,AGT,MUNDUR 1,84
+361,KALBAR_12,"Sanggau bagian utara, Sekadau bagian utara, Sintang bagian utara, sebagian kecil Kapuas Hulu bagian barat",,,,,,,,BN,AGT,MUNDUR 1,84
+362,KALBAR_13,"Bengkayang, Landak bagian tengah, Sambas bagian timur, Sanggau bagian barat",,,,,,,,BN,AGT,MUNDUR 1,84
+363,KALBAR_14,"Kota Singkawang bagian timur, Bengkayang, Sambas bagian timur, sebagian kecil Mempawah bagian utara",,,,,,,,BN,JUN,MAJU 1,84
+364,KALBAR_15,Sambas bagian utara,,,,,,,,BN,AGT,MUNDUR 1,84
+365,KALTENG_01,Sebagian besar Kabupaten Murung Raya bagian utara,,,,,,,,BN,JUL,SAMA,84
+366,KALTENG_02,"Kabupaten Murung Raya bagian selatan, Sebagian kecil Kabupaten Barito Utara bagian utara dan sebagian kecil Gunung Mas bagian utara",,,,,,,,N,AGT,MUNDUR 1,84
+367,KALTENG_03,"Sebagian besar Kabupaten Gunung Mas, Kabupaten Kapuas bagian utara dan sebagian kecil Kabupaten Murung Raya bagian selatan",,,,,,,,BN,AGT,MUNDUR 1,84
+368,KALTENG_04,"Sebagian besar Kabupaten Katingan bagian utara, sebagian kecil Kabupaten Seruyan",,,,,,,,BN,JUL,SAMA,84
+369,KALTENG_05,Sebagian kecil Kabupaten Murung Raya bagian Tenggara dan Sebagian Kabupaten Barito utara bagian tengah hingga barat,JUN II,MAJU 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,85
+370,KALTENG_06,Sebagian Kabupaten Barito Utara bagian selatan dan Sebagian kecil Kabupaten Baruto Selatan bagian utara,JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,85
+371,KALTENG_07,"Sebagian besar Kabupaten Kapuas bagian tengah, sebagian Kabupaten Pulang Pisau bagian utara, Seluruh Kota Palangka Raya, Kabupaten Katingan bagian tengah dan sebagian kecil Kabupaten Gunung Mas bagian selatan",JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,85
+372,KALTENG_08,"Sebagian kecil Kabupaten Katingan bagian tengah, Sebagian besara Kabupaten Kotawaringin Timur bagian utara, Sebagian Kabupaten Seruyan bagian Utara, Sebagian besar Kabupaten Lamandau bagian tengah hingga utara dan sebagian kecil Kabupaten Kotawaringin Barat bagian utara",JUN I,MAJU > 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,85
+373,KALTENG_09,"Sebagian besar Kabupaten Kotawaringin Timur bagian tengah, Sebagian Kabupaten Seruyan bagian Tengah, Sebagian besar Kabupaten Lamandau bagian selatan, sebagian besar Kabupaten Kotawaringin Barat bagian tengah dan sebagian besar Kabupaten Sukamara bagian tengah hingga utara",JUN I,MAJU > 3,BN,AGT,SAMA,12,LEBIH PANJANG >= 3,,,,85
+374,KALTENG_10,"Sebagian besar Kabupaten Kotawaringin Timur bagian selatan, Sebagian Kabupaten Katingan bagian selatan dan Sebagian besar Kabupaten Pulang Pisau bagian barat laut",JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,86
+375,KALTENG_11,"Seluruh Kabupaten Barito Timur, Kabupaten Barito Selatan bagian tengah hingga selatan, Sebagian kecil Kabupaten Barito Selatan bagian utara dan Sebagian kecil Kabupaten Kapuas bagian tengah.",JUN I,MAJU 2,BN,AGT,SAMA,12,LEBIH PANJANG 2,,,,86
+376,KALTENG_12,"Sebagian besar Kabupaten Kapuas Bagian selatan, Sebagian besar Kabupaten Pulang Pisau bagian Selatan dan Sebagian kecil Kabupaten Katingan bagian selatan (Teluk Sebangau, Pantai Pagatan)",MEI III,MAJU 3,BN,AGT,SAMA,13,LEBIH PANJANG >= 3,,,,86
+377,KALTENG_13,"Sebagian Kecil Kotawaringin Timur bagian selatan (Teluk Sampit, Pantai Ujung Pandaran), Sebagian besar Kabupaten Seruyan bagian selatan, Sebagian besar Kotawaringin Barat bagian selatan (Teluk Kumai) dan Sebagian besar Kabupaten Sukamara bagian selatan.",JUN III,MAJU 2,BN,AGT,SAMA,10,LEBIH PANJANG 2,,,,86
+378,KALTARA_01,Bulungan bagian tenggara ( Sebagian Wilayah Kecamatan Tanjung Palas Timur ),JUN II,MAJU > 3,BN,AGT,SAMA,9,LEBIH PANJANG >= 3,,,,86
+379,KALTARA_02,Kabupaten Nunukan ( Pulau Sebatik ),SUDAH MK,SUDAH MK,BN,SUDAH PUNCAK,SUDAH PUNCAK,11,LEBIH PANJANG >= 3,,,,86
+380,KALTARA_03,Kabupaten Nunukan (Pulau Nunukan),SUDAH MK,SUDAH MK,BN,FEB,MAJU 1,10,LEBIH PANJANG >= 3,,,,86
+381,KALTARA_04,"Sebagian Kabupaten Bulungan bagian utara dan barat daya, sebagian Kabupaten Malinau",,,,,,,,N,JUL,MUNDUR 1,86
+382,KALTARA_05,"Sebagian Kabupaten Nunukan bagian utara, tengah, barat dan timur laut, Sebagian wilayah kecil Kabupaten Tana Tidung ( Tana Lia ), Sebagian Kecil Kabupaten Bulungan ( Pulau Bunyu ) dan sebagia wilayah kabupaten Malinau bagian barat, selatan dan barat daya",,,,,,,,N,AGT,MUNDUR 1,87
+383,KALTARA_06,"Sebagian wilayah Kabupaten Bulungan tengah, Barat dan Sebagian kecil wilayah timur",,,,,,,,N,JUL,MUNDUR 1,87
+384,KALTARA_07,Sebagian wilayah Kabupaten Malinau bagian barat daya ujung ( wilayah Kayan hulu dan Kayan Selatan ),,,,,,,,N,AGT,MUNDUR 1,87
+385,KALTIM_01,Kab. Berau bagian barat laut,,,,,,,,N,JUL,MUNDUR 1,87
+386,KALTIM_02,"Kab. Berau bagian barat, Kab. Kutai Timur bagian barat, Kab. Kutai Kartanegara bagian barat",,,,,,,,N,AGT,MUNDUR 1,87
+387,KALTIM_03,"Kab. Mahakam Ulu, Kab. Kutai Kartanegara bagian barat, Kab. Kutai Timur bagian barat Daya",,,,,,,,N,AGT,MUNDUR 1,87
+388,KALTIM_04,"Kab. Mahakam Ulu bagian selatan, Kab. Kutai Barat bagian utara",,,,,,,,N,AGT,MUNDUR 1,87
+389,KALTIM_05,"Kab. Kutai Timur bagian barat, Kab. Berau bagian tengah",AGT I,SAMA,BN,AGT,SAMA,4,LEBIH PANJANG 1,,,,87
+390,KALTIM_06,"Kab. Berau bagian tengah, Kab. Kutai Timur bagian tengah",JUL II,MAJU 2,N,AGT,SAMA,8,LEBIH PANJANG >= 3,,,,87
+391,KALTIM_07,"Kab. Berau bagian timur, Kab. Kutai Timur bagian utara",JUN III,MAJU 1,N,AGT,MAJU 1,11,LEBIH PANJANG >= 3,,,,88
+392,KALTIM_08,"Kab. Berau bagian timur, Kota Bontang, Kota Samarinda, Kab. Kutai Kartanegara bagian timur, Kab Kutai Timur bagian timur, Kab. Penajam Paser Utara bagian utara",JUN II,MAJU 1,BN,AGT,MAJU 1,12,SAMA,,,,88
+393,KALTIM_09,"Kab. Kutai Kartanegara bagian tengah, Kab. Kutai Timur bagian tengah",AGT I,SAMA,BN,AGT,SAMA,6,LEBIH PANJANG >= 3,,,,88
+394,KALTIM_10,"Kab. Kutai Kartanegara bagian tengah, Kab. Kutai Timur bagian tengah",JUN III,SAMA,N,AGT,SAMA,11,SAMA,,,,88
+395,KALTIM_11,"Kab. Kutai Kartanegara bagian utara, Kab. Kutai Timur bagian selatan",JUL I,SAMA,BN,AGT,SAMA,9,SAMA,,,,88
+396,KALTIM_12,"Kab. Kutai Kartanegara bagian Timur, Kota Samarinda bagian utara",JUN III,MAJU 1,BN,AGT,MAJU 1,11,LEBIH PANJANG 2,,,,88
+397,KALTIM_13,"Kab. Kutai Barat bagian Tengah, Kab. Kutai Kartanegara bagian tengah",JUL II,MAJU 1,BN,AGT,SAMA,8,LEBIH PANJANG 1,,,,88
+398,KALTIM_14,"Kab. Kutai Barat bagian tengah, Kab. Kutai Kartanegara bagian tengah, Kab. Kutai Timur bagian tengah",JUN II,MAJU 3,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,88
+399,KALTIM_15,"Kab. Kutai Barat bagian selatan, Kab. Kutai Kartanegara bagian tengah, Kabupaten Paser bagian utara, Kab. Penajam Paser Utara bagian selatan",JUN III,SAMA,N,AGT,SAMA,11,LEBIH PENDEK 1,,,,88
+400,KALTIM_16,"Kab. Kutai Kartanegara bagian selatan, Kab. Kutai Barat bagian timur, Kab. Paser bagian timur laut, Kab. Penajam Paser Utara bagian barat",JUN III,SAMA,N,AGT,SAMA,11,LEBIH PENDEK 1,,,,88
+401,KALTIM_17,"Kota Balikpapan, Kab. Penajam Paser Utara, Kab. Kutai Kartanegara bagian selatan",JUL II,SAMA,BN,AGT,SAMA,10,SAMA,,,,89
+402,KALTIM_18,"Kota Balikpapan bagian selatan, Kab. Penajam Paser Utara bagian timur",AGT I,MAJU > 3,BN,AGT,MAJU 1,6,LEBIH PANJANG >= 3,,,,89
+403,KALTIM_19,Kab. Paser,JUN II,SAMA,N,AGT,SAMA,12,LEBIH PENDEK 1,,,,89
+404,KALTIM_20,Kab. Paser bagian tenggara,JUL II,SAMA,N,SEP,MAJU 1,11,SAMA,,,,89
+405,KALSEL_01,Sebagian besar Kab. Tabalong bagian utara,JUN I,MAJU 1,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,89
+406,KALSEL_02,"Sebagian besar Kab. Balangan, sebagian besar Kab. Hulu Sungai Utara, sebagian Kab. Hulu Sungai Tengah bagian utara, sebagian besar Kab. Tabalong bagian tengah",MEI II,MAJU 2,BN,AGT,SAMA,14,SAMA,,,,89
+407,KALSEL_03,"Sebagian kecil Kab. Hulu Sungai Utara bagian utara, sebagian Kab. Balangan bagian barat, sebagian Kab. Tabalong bagian selatan",APR III,MAJU 2,BN,JUL,MAJU 1,15,LEBIH PENDEK 1,,,,89
+408,KALSEL_04,"Seluruh Kab. Barito Kuala, seluruh Kota Banjarmasin, sebagian kecil Kota Banjarbaru bagian barat, sebagian besar Kab. Banjar bagian barat, sebagian besar Kab. Tapin, sebagian Kab. Hulu Sungai Selatan bagian barat, sebagian Kab. Hulu Sungai Utara bagian selatan, sebagian Kab. Hulu Sungai Tengah bagian utara, sebagian kecil Kab. Tanah Laut bagian utara",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,89
+409,KALSEL_05,"Sebagian Kab. Tanah Laut bagian utara, sebagian besar Kota Banjarbaru, Sebagian besar Kab. Banjar bagian tengah hingga utara, sebagian Kab. Tapin bagian Timur, sebagian",MEI II,MAJU > 3,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,89
+410,KALSEL_06,"Sebagian Kab. Banjar bagian tenggara, sebagian besar Kab. Tanah Laut, sebagian Kab. Tanah Bumbu bagian tengah",JUN III,MAJU 3,BN,AGT,MAJU 1,14,LEBIH PANJANG >= 3,,,,90
+411,KALSEL_07,Sebagian Kab. Tanah Laut bagian timur dan sebagian Kab. Tanah Bumbu bagian barat,JUL III,MAJU > 3,BN,SEP,SAMA,11,LEBIH PANJANG >= 3,,,,90
+412,KALSEL_08,"Sebagian kecil Kab. Banjar bagian timur, sebagian Kab. Tanah Bumbu bagian utara, sebagian besar Kotabaru Darat, sebagian kecil Kab. Tapin bagian timur, sebagian kecil Kab. Hulu Sungai Selatan bagian timur, sebagian kecil Kab. Hulu Sungai Tengah bagian timur, sebagian kecil Kab. Balangan bagian timur",JUN I,MAJU > 3,BN,AGT,SAMA,16,LEBIH PANJANG >= 3,,,,90
+413,KALSEL_09,"Sebagian Kab. Tanah Bumbu bagian timur laut, sebagian Kab. Kotabaru Darat bagian tenggara",JUL II,MAJU 2,BN,AGT,MAJU 1,12,LEBIH PANJANG 2,,,,90
+414,KALSEL_10,Kab. Kotabaru wilayah Pulau Laut bagian utara,JUL II,MAJU 2,BN,AGT,MAJU 1,12,LEBIH PANJANG 2,,,,90
+415,KALSEL_11,Kab. Kotabaru wilayah Pulau Laut bagian selatan,JUN II,MAJU > 3,BN,SEP,SAMA,15,LEBIH PANJANG >= 3,,,,90
+416,KALSEL_12,Kab. Kotabaru seluruh Pulau Sebuku,JUL II,MAJU 2,BN,AGT,MAJU 1,12,LEBIH PANJANG >= 3,,,,90
+417,BALI_01,Sebagian besar Jembrana,APR I,MAJU 2,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,90
+418,BALI_02,Jembrana bagian barat dan Buleleng bagian barat,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG 1,,,,90
+419,BALI_03,Jembrana bagian utara dan Buleleng bagian tengah,APR I,MAJU 2,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,90
+420,BALI_04,Jembrana bagian timur dan Tabanan bagian barat,MEI I,MUNDUR 1,BN,AGT,SAMA,15,LEBIH PENDEK 1,,,,91
+421,BALI_05,Buleleng bagian selatan,MEI II,SAMA,BN,AGT,SAMA,18,LEBIH PANJANG >= 3,,,,91
+422,BALI_06,"Tabanan bagian utara, Badung bagian utara, Gianyar bagian utara dan Bangli bagian tengah",MEI II,MAJU 2,BN,AGT,SAMA,14,LEBIH PANJANG 2,,,,91
+423,BALI_07,"Buleleng bagian tengah dan selatan, Tabanan bagian utara dan Badung bagian utara",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,91
+424,BALI_08,Buleleng bagian utara,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG 2,,,,91
+425,BALI_09,Buleleng bagian utara dan timur Karangasem bagian utara,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG 2,,,,91
+426,BALI_10,"Bangli bagian utara dan tengah, Karangasem bagian barat dan Buleleng bagian tenggara",MEI I,MUNDUR 1,BN,AGT,SAMA,22,LEBIH PANJANG 2,,,,91
+427,BALI_11,Bangli bagian utara dan timur,APR II,SAMA,BN,AGT,SAMA,24,LEBIH PANJANG 2,,,,91
+428,BALI_12,Karangasem bagian timur,APR I,MUNDUR 1,N,AGT,SAMA,25,SAMA,,,,91
+429,BALI_13,Karangasem bagian tengah,APR I,MAJU 3,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,91
+430,BALI_14,Karangasem bagian barat dan Bangli bagian selatan,MEI I,MAJU 3,BN,AGT,SAMA,22,LEBIH PANJANG >= 3,,,,91
+431,BALI_15,"Tabanan bagian tengah, Badung bagian tengah dan Gianyar bagian tengah",MEI I,MUNDUR 1,BN,AGT,SAMA,15,LEBIH PENDEK 1,,,,91
+432,BALI_16,"Tabanan bagian tengah, Gianyar bagian selatan dan Badung bagian tengah",APR III,SAMA,N,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,91
+433,BALI_17,"Bangli bagian selatan, Karangasem bagian selatan dan Klungkung bagian utara",APR I,MAJU 2,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,91
+434,BALI_18,"Gianyar bagian selatan, Klungkung bagian selatan dan Karangasem bagian selatan",MAR II,MAJU 1,BN,AGT,SAMA,27,LEBIH PANJANG >= 3,,,,92
+435,BALI_19,"Badung bagian selatan, Gianyar bagian selatan, Tabanan bagian selatan dan Kota Denpasar",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,92
+436,BALI_20,Pulau Nusa Penida,MAR I,MAJU 1,BN,AGT,SAMA,29,LEBIH PANJANG >= 3,,,,92
+437,NTB_01,"Kota Mataram, Sebagian Lombok Barat bagian tengah, sebagian kecil Lombok Utara bagian selatan, sebagian kecil Lombok Tengah bagian tengah",APR III,SAMA,BN,AGT,SAMA,22,LEBIH PANJANG >= 3,,,,92
+438,NTB_02,sebagian kecil Lombok Utara bagian tengah,APR I,MAJU 2,BN,AGT,SAMA,26,LEBIH PANJANG >= 3,,,,92
+439,NTB_03,"sebagian Lombok Utara bagian utara, sebagian kecil Lombok Timur bagian utara",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,92
+440,NTB_04,"sebagian kecil Lombok Utara bagian tengah, sebagian kecil Lombok Timur bagian utara",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,92
+441,NTB_05,sebagian Lombok Timur bagian tengah dan utara,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,92
+442,NTB_06,Sebagian Lombok Timur bagian timur,APR I,MAJU 1,N,AGT,SAMA,21,LEBIH PENDEK 1,,,,92
+443,NTB_07,"sebagian kecil Lombok Tengah bagian selatan dan timur, sebagian kecil Lombok Timur bagian selatan",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,92
+444,NTB_08,"sebagian kecil Lombok Barat bagian timur, dan sebagian Lombok Tengah bagian tengah dan selatan",APR I,MAJU 1,BN,AGT,SAMA,24,LEBIH PANJANG >= 3,,,,92
+445,NTB_09,"sebagian Lombok Barat bagian selatan, dan sebagian kecil Lombok Tengah bagian selatan",APR I,MAJU 1,BN,JUL,MAJU 1,20,LEBIH PENDEK 2,,,,92
+446,NTB_10,"sebagian kecil Lombok Barat bagian utara, sebagian Lombok Tengah bagian utara, sebagian kecil Lombok Timur bagian barat, sebagian kecil Lombok Utara bagian selatan",MEI I,MUNDUR 1,BN,AGT,SAMA,20,LEBIH PANJANG 1,,,,93
+447,NTB_11,"sebagian kecil Sumbawa bagian barat, sebagian Sumbawa Barat bagian barat",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+448,NTB_12,Sebagian Sumbawa bagian utara,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG 2,,,,93
+449,NTB_13,sebagian Sumbawa bagian utara dan tengah,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+450,NTB_14,"Sebagian Sumbawa bagian tengah, sebagian kecil Sumbawa Barat bagian timur dan utara",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+451,NTB_15,"sebagian sumbawa Barat bagian selatan dan Timur, sebagian kecil Sumbawa bagian timur",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+452,NTB_16,sebagian Sumbawa bagian selatan,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+453,NTB_17,"sebagian Sumbawa bagian tengah, selatan dan Timur, sebagian kecil Dompu bagian selatan",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,93
+454,NTB_18,sebagian kecil sumbawa bagian utara dan timur,APR II,MUNDUR 1,BN,AGT,SAMA,25,LEBIH PANJANG 1,,,,93
+455,NTB_19,"sebagian kecil Dompu bagian tengah, sebagian kecil Bima atas bagian selatan",APR I,MAJU 1,N,AGT,SAMA,20,LEBIH PENDEK 2,,,,93
+456,NTB_20,"sebagian kecil Dompu bagian utara, sebagian Bima atas bagian tengah dan utara",APR II,MAJU 2,BN,AGT,SAMA,24,LEBIH PANJANG >= 3,,,,93
+457,NTB_21,"sebagian kecil dompu bagian uatara, sebagian Bima bagian utara",MEI I,SAMA,BN,SEP,MUNDUR > 1,22,LEBIH PANJANG >= 3,,,,93
+458,NTB_22,"sebagian kecil dompu bagian selatan, sebagian kecil Bima bawah bagian selatan",APR I,SAMA,BN,AGT,SAMA,26,LEBIH PANJANG >= 3,,,,94
+459,NTB_23,"sebagian Dompu bagian tengah dan Timur, sebagian Bima bawah bagian timur, selatan dan tengah",APR I,SAMA,BN,AGT,SAMA,26,LEBIH PANJANG >= 3,,,,94
+460,NTB_24,"sebagian Dompu bagian utara, sebagian Bima bawah bagian utara",APR I,MAJU 1,BN,JUL,MAJU 1,25,LEBIH PANJANG 2,,,,94
+461,NTB_25,"Kota Bima, sebagian Bima bagian utara",MAR II,MAJU 3,BN,AGT,SAMA,27,LEBIH PANJANG >= 3,,,,94
+462,NTB_26,"sebagian kecdil Kota Bima bagian selatan, sebagian Bima bagian tengah dan selatan",APR I,MUNDUR 1,BN,AGT,SAMA,26,LEBIH PANJANG 2,,,,94
+463,NTB_27,sebagian Bima bagian selatan dan timur,MAR III,MUNDUR 1,BN,AGT,SAMA,27,LEBIH PANJANG 1,,,,94
+464,NTT_01,"Kepulauan Padar, Komodo, Manggarai barat bagian barat dan selatan",APR I,MUNDUR 1,N,JUL,MAJU 1,25,LEBIH PENDEK 2,,,,94
+465,NTT_02,Manggarai Barat bagian tengah,APR III,MUNDUR 1,N,SEP,MUNDUR 1,23,SAMA,,,,94
+466,NTT_03,"Manggarai Barat bagian utara, Manggarai bagian Utara, Manggarai Timur bagian utara dan Ngada bagian utara",APR III,SAMA,BN,SEP,MUNDUR 1,23,LEBIH PANJANG >= 3,,,,94
+467,NTT_04,"Manggarai Barat bagian timur, Manggarai bagian tengah dan Manggarai Timur bagian tengah",APR III,SAMA,BN,SEP,MUNDUR 1,23,LEBIH PANJANG >= 3,,,,94
+468,NTT_05,"Manggarai Barat bagian tenggara, Manggarai bagian selatan, Manggarai Timur bagian selatan dan Ngada bagian barat daya",APR III,SAMA,N,SEP,MUNDUR 1,23,LEBIH PANJANG >= 3,,,,94
+469,NTT_06,"Manggarai Timur bagian timur, Ngada dan Nagekeo bagian barat",APR II,SAMA,BN,AGT,SAMA,24,LEBIH PANJANG 2,,,,94
+470,NTT_07,"Ngada bagian utara, Ngada bagian tenggara dan Nagekeo bagian barat",APR II,SAMA,BN,SEP,MUNDUR 1,24,LEBIH PANJANG 1,,,,95
+471,NTT_08,"Nagekeo bagian timur laut, Ende dan Sikka bagian barat laut",APR I,MAJU 1,N,SEP,MUNDUR 1,23,SAMA,,,,95
+472,NTT_09,"Ende bagian tenggara, Sikka dan Flores Timur bagian selatan",APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG 2,,,,95
+473,NTT_10,"Flores Timur bagian utara, Adonara dan Solor",APR I,MUNDUR 2,BN,AGT,SAMA,25,LEBIH PENDEK 2,,,,95
+474,NTT_11,Lembata,APR I,MUNDUR 2,N,SEP,MUNDUR 1,26,LEBIH PENDEK 1,,,,95
+475,NTT_12,"Pantar, Alor bagian barat dan utara",APR I,MUNDUR 2,N,AGT,SAMA,25,SAMA,,,,95
+476,NTT_13,Alor bagian tengah dan tenggara,APR I,MUNDUR 1,BN,SEP,MUNDUR 1,25,SAMA,,,,95
+477,NTT_14,Sumba Barat Daya dan Sumba Barat bagian barat,APR I,MAJU 1,N,AGT,SAMA,25,LEBIH PANJANG 2,,,,95
+478,NTT_15,Sumba Tengah bagian utara dan Sumba Timur bagian utara,APR I,MUNDUR 2,N,AGT,SAMA,23,LEBIH PENDEK >= 3,,,,95
+479,NTT_16,"Sumba Barat bagian timur, Sumba Tengah bagian selatan dan Sumba Timur bagian tengah",APR II,SAMA,N,AGT,SAMA,24,LEBIH PANJANG >= 3,,,,95
+480,NTT_17,Sumba Timur bagian tenggara,APR I,MUNDUR 1,N,AGT,SAMA,25,SAMA,,,,95
+481,NTT_18,Sabu Raijua,APR I,MAJU 2,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,95
+482,NTT_19,Rote Ndao,APR I,MUNDUR 2,BN,SEP,MUNDUR 1,26,LEBIH PENDEK 1,,,,95
+483,NTT_20,Kota Kupang dan Kupang bagian barat,APR I,MUNDUR 1,BN,JUL,MAJU 1,25,SAMA,,,,95
+484,NTT_21,Kupang bagian utara,APR II,SAMA,N,SEP,MUNDUR 1,24,LEBIH PANJANG 2,,,,95
+485,NTT_22,Kupang bagian tengah dan timur serta Timor Tengah Selatan bagian barat,APR II,SAMA,BN,SEP,MUNDUR 1,24,LEBIH PANJANG >= 3,,,,95
+486,NTT_23,Kupang bagian tenggara dan Timor Tengah Selatan bagian selatan,APR I,MAJU 1,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,96
+487,NTT_24,"Kupang bagian timur laut, Timor Tengah Selatan bagian utara dan Timor Tengah Utara bagian barat",APR II,SAMA,BN,AGT,MAJU 1,24,LEBIH PANJANG 2,,,,96
+488,NTT_25,Timor Tengah Selatan bagian tengah,APR II,SAMA,BN,SEP,SAMA,24,LEBIH PANJANG >= 3,,,,96
+489,NTT_26,"Timor Tengah Utara bagian timur, Belu bagian selatan dan Malaka bagian utara",APR I,MAJU 2,BN,SEP,MUNDUR 1,25,LEBIH PANJANG >= 3,,,,96
+490,NTT_27,"Timor Tengah Selatan bagian timur, Timor Tengah Utara bagian selatan dan Malaka bagian selatan",APR I,MAJU 2,BN,SEP,MUNDUR 1,25,LEBIH PANJANG >= 3,,,,96
+491,NTT_28,Timor Tengah Utara bagian timur laut dan Belu bagian utara,APR I,MAJU 2,BN,AGT,SAMA,26,LEBIH PANJANG >= 3,,,,96
+492,SULUT_01,"Sebagian besar Bolaang Mongondow utara, sebagian Bolaang Mongondow.",JUN II,MAJU 2,N,JUL,MAJU 1,13,LEBIH PANJANG 2,,,,96
+493,SULUT_02,"Sebagian Bolaang Mongondow bagian timur, sebagian besar Minahasa Selatan, sebagian Minahasa Tenggara, Minahasa bagian barat daya hingga barat, Sebagian Kota tomohon.",JUN II,MAJU 2,BN,AGT,SAMA,11,SAMA,,,,96
+494,SULUT_03,"Minahasa Selatan bagian Utara, sebagian Kota Tomohon, Minahasa bagian Utara, Seluruh Kota Manado, sebagian besar Minahasa Utara, sebagian Kota Bitung, Seluruh Kepulauan Siau Tagulandang Biaro.",JUN II,MAJU 2,N,AGT,SAMA,11,SAMA,,,,96
+495,SULUT_04,"Sebagian kecil Bolaang Mongondow Utara bagian Selatan, sebagian besar Bolaang Mongondow, Bolaang Mongondow Selatan",JUL III,MAJU 1,BN,AGT,MAJU 1,9,LEBIH PANJANG 1,,,,96
+496,SULUT_05,"Sebagian kecil Bolaang Mongondow bagian barat daya, Bolaang Mongondow Selatan bagian barat.",JUL II,MAJU 2,BN,SEP,MAJU 1,17,LEBIH PANJANG >= 3,,,,97
+497,SULUT_06,"Sebagian kecil Bolaang Mongondow bagian selatan, sebagian besar Bolaang Mongondow selatan.",AGT I,MAJU > 3,BN,SEP,MAJU 1,10,LEBIH PANJANG >= 3,,,,97
+498,SULUT_07,"Sebagian kecil Bolaang Mongondow bagian Timur, sebagian Bolaang Mongondow Timur, Minahasa Selatan bagian selatan, Minahasa Tenggara bagian selatan hingga barat daya.",JUN II,MAJU 2,BN,AGT,MAJU 1,15,LEBIH PANJANG >= 3,,,,97
+499,SULUT_08,"Minahasa Tenggara bagian timur hingga tenggara, Minahasa bagian selatan.",JUN II,MAJU > 3,BN,AGT,MAJU 1,13,LEBIH PANJANG >= 3,,,,97
+500,SULUT_09,"Minahasa bagian timur hingga tenggara, Minahasa Utara bagian selatan, sebagian besar Kota Bitung.",JUN II,MAJU 1,BN,AGT,SAMA,12,SAMA,,,,97
+501,SULUT_10,"Seluruh Kepulauan Sangihe, seluruh Kepulauan Talaud.",,,,,,,,N,AGT,SAMA,97
+502,GORONTALO_01,Gorontalo Utara,MEI I,MAJU > 3,BN,JUL,MAJU > 1,16,LEBIH PANJANG >= 3,,,,97
+503,GORONTALO_02,"Sebagian Kab. Gorontalo Utara bagian utara, sebagian kecil Kab. Pohuwato bagian utara",JUN II,MAJU 2,AN,AGT,MAJU 1,13,LEBIH PANJANG 2,,,,97
+504,GORONTALO_03,Sebagian kecil Kab. Pohuwato bagian barat laut,MEI III,MAJU > 3,BN,SEP,SAMA,22,LEBIH PANJANG >= 3,,,,97
+505,GORONTALO_04,"sebagian Kab. Pohuwato bagian tengah, sebagian kecil Kab. Boalemo bagian barat laut",JUL I,MAJU 1,N,AGT,MAJU 1,11,SAMA,,,,97
+506,GORONTALO_05,"Sebagian Kab. Bone Bolango bagian utara, sebagian Kab. Gorontalo bagian tengah, sebagian kecil Kab. Boalemo bagian barat laut",JUL I,SAMA,BN,AGT,MAJU 1,16,LEBIH PANJANG >= 3,,,,98
+507,GORONTALO_06,"Sebagian Kab. Bone Bolango bagian barat daya, sebagian kecil Kab. Boalemo, sebagian Kab. Gorontalo bagian selatan, Seluruh Kota Gorontalo, Sebagian Kab. Pohuwato bagian selatan",JUL I,MAJU 1,AN,SEP,SAMA,11,LEBIH PENDEK >= 3,,,,98
+508,GORONTALO_07,Sebagian kecil Kab. Boalemo bagian selatan (Tilamuta dan Dulupi),JUL I,MAJU 2,BN,FEB 2027,MUNDUR > 1,25,LEBIH PANJANG >= 3,,,,98
+509,GORONTALO_08,Sebagian Kab. Bone Bolango bagian tenggara,JUL I,MAJU 1,BN,AGT,MAJU 1,13,LEBIH PANJANG 1,,,,98
+510,SULTENG_01,"Buol (Paleleh, Paleleh Barat, Gadung)",JUN III,MAJU 2,N,SEP,SAMA,14,LEBIH PANJANG >= 3,,,,98
+511,SULTENG_02,"Buol, Donggala, Parigi Moutong, Toli Toli",JUL III,MAJU 1,BN,SEP,SAMA,7,LEBIH PENDEK 1,,,,98
+512,SULTENG_03,"Toli-Toli (Baolan, Basidondo, Dampal Selatan, Dampal Utara, Dondo, Galang, Toli-Toli Utara, Dako Pamean, Ogodeide, Lampasio), Buol (Tiloan, Lakea,Biau, Karamat, Momunu, Bukal, Bokat, Bunobogu), Sebagian Parigi Moutong, Sebagian Donggala",JUN I,MAJU 2,N,SEP,SAMA,22,LEBIH PANJANG >= 3,,,,98
+513,SULTENG_04,"Parigi Moutong (Sidoan, Tinombo, Palasa, Tomini, Mepanga, Ongka Malino)",JUN III,SAMA,BN,SEP,MUNDUR 1,12,SAMA,,,,98
+514,SULTENG_05,"Donggala Pantai Timur (Dampelas, Sojol)",JUN III,SAMA,N,SEP,SAMA,14,LEBIH PANJANG 2,,,,98
+515,SULTENG_06,"Parigi Moutong (Tinombo Selatan, Kasimbar, Toribulu, Ampibabo)",JUL III,MAJU 1,N,SEP,SAMA,11,SAMA,,,,98
+516,SULTENG_07,"Donggala Pantai Timur (Sindue Tobata, Sirenja, Balaesang, Balaesang Tanjung, Kamonji)",JUN III,MAJU > 3,BN,SEP,SAMA,10,LEBIH PENDEK 1,,,,99
+517,SULTENG_08,"Palu, Donggala (Banawa)",,,,,,,,N,AGT,MUNDUR 1,99
+518,SULTENG_09,"Sebagian Palu, Donggala (Sindue, Labuan, Tanantovea), Parigi Moutong (Siniu, Parigi Utara, Parigi Tengah, Parigi, Parigi Barat, Parigi Selatan)",,,,,,,,N,AGT,SAMA,99
+519,SULTENG_10,"Sebagian Palu, Donggala (Banawa Tengah), Sigi (Marawola Barat, Marawola, Dolo, Dolo Barat, Biromaru, Tanambulava)",,,,,,,,N,JUL,SAMA,99
+520,SULTENG_11,"Donggala Pantai Barat bagian Barat (Banawa Selatan, Pinembani, Dolo Selatan)",JUN III,MAJU 2,N,AGT,SAMA,11,LEBIH PANJANG 1,,,,99
+521,SULTENG_12,"Sigi (Nokilalaki, Palolo, Gumbasa), sebagian Poso",DES I,SAMA,N,JAN 2027,MUNDUR 1,9,LEBIH PENDEK 1,,,,99
+522,SULTENG_13,"Parigi Moutong (Torue, Balinggi, Sausu), Poso (Poso Pesisir Utara, Poso Pesisir), sebagian Sigi",JUL III,MAJU > 3,BN,SEP,SAMA,7,LEBIH PANJANG 2,,,,99
+523,SULTENG_14,"Poso (Lore Piore, Lore Utara, Lore TImur), Sigi (Lindu)",JUL I,MAJU 1,BN,SEP,MAJU 1,9,LEBIH PENDEK 1,,,,99
+524,SULTENG_15,"Donggala Pantai Barat bagian barat (Riopakava), Sebagian Kab. Sigi (Kulawi)",JUL I,MAJU 1,BN,AGT,SAMA,9,LEBIH PANJANG 1,,,,99
+525,SULTENG_16,"Sigi (Pipikoro, Kulawi Selatan), sebagian Poso (Lore Barat, Lore Selatan)",,,,,,,,N,JUL,SAMA,99
+526,SULTENG_17,"Poso (Poso Pesisir Selatan, Pamona Puselemba, Pamona Utara, Lage, Poso Kota), sebagian Timur Tojo Una-Una",JUL III,MAJU 1,BN,AGT,MAJU 1,7,LEBIH PENDEK 1,,,,99
+527,SULTENG_18,"Poso bagian Selatan (Tomoni Selatan, Tomoni Tenggara), sebagian Morowali Utara (Mori",JUL III,MAJU > 3,N,SEP,MAJU 1,8,LEBIH PANJANG >= 3,,,,99
+528,SULTENG_19,"Morowali Utara (Bungku Utara, Petasia, Petasia Timur)",SEP I,MAJU 1,BN,SEP,MAJU 1,4,SAMA,,,,100
+529,SULTENG_20,"Sebagian Morowali (Bungku Tengah, Bungku Barat, Bumi Raya, Witaponda), sebagian Morowali Utara (Lembo, Petasia Timur)",AGT III,MAJU 1,N,SEP,SAMA,5,SAMA,,,,100
+530,SULTENG_21,"Morowali (Bungku Timur, Bahodopi, Bungku Pesisir, Bungku Selatan, Menui Kepulauan)",JUL II,MAJU 2,BN,SEP,SAMA,8,LEBIH PENDEK 1,,,,100
+531,SULTENG_22,"Sebagian Morowali Utara, Tojo Una-Una (Tojo Barat, Ulubongka, Ampana Kota, Ampana Tete)",AGT I,SAMA,N,SEP,SAMA,6,LEBIH PENDEK >= 3,,,,100
+532,SULTENG_23,Tojo Una-Una (Una-Una),JUN III,MAJU > 3,BN,SEP,SAMA,14,LEBIH PANJANG >= 3,,,,100
+533,SULTENG_24,"Banggai (Nuhon, Toili), sebagian Barat Tojo Una- Una , sebagian Morowali Utara",AGT II,SAMA,N,SEP,MAJU 1,21,LEBIH PENDEK 1,,,,100
+534,SULTENG_25,"Banggai (Toili Barat), Morowali Utara (Mamosalato)",AGT III,MAJU 2,BN,SEP,MAJU 1,8,LEBIH PANJANG 1,,,,100
+535,SULTENG_26,"Banggai (Moilong, Batui Selatan)",AGT I,MAJU 2,BN,SEP,MAJU 1,23,LEBIH PANJANG 2,,,,100
+536,SULTENG_27,"Tojo Una-Una (Togean, Walea Besar, Walea Kepulauan), Banggai (Balantak, Balantak Utara, Balantak Selatan, Bualemo, Lobu, Luwuk, Luwuk Selatan, Luwuk Timur, Luwuk Utara, Mantoh, Masama, Kintom, Lamala, Nambo, Pagimana, Bunta, Simpangraya, Batui)",JUL II,MAJU 2,BN,SEP,MAJU 1,25,LEBIH PANJANG 2,,,,100
+537,SULTENG_28,"Banggai Kepulauan (Buko, Buko Selatan, Bulagi, Bulagi selatan, Bulagi Utara)",AGT I,MAJU 1,BN,SEP,MAJU 1,25,LEBIH PANJANG >= 3,,,,100
+538,SULTENG_29,"Banggai Kepulauan (Peling Tengah, Totikum Selatan, Totikum, Tinakung Utara, Tinakung Selatan, Tinakung, Liang), Banggai Laut (Banggai, Banggai Selatan, Banggai Tengah, Banggai Utara, Bangkurung, Bokan Kepulauan, Bulagi Selatan, Labobo)",JUL II,MAJU 2,BN,SEP,MAJU 1,25,LEBIH PANJANG >= 3,,,,101
+539,SULBAR_01,Kab. Mamuju Utara bagian utara,JUL II,MAJU 1,N,AGT,SAMA,4,LEBIH PENDEK >= 3,,,,101
+540,SULBAR_02,Sebagian besar wilayah Kab. Mamuju Utara bagian selatan,,,,,,,,BN,AGT,MUNDUR 1,101
+541,SULBAR_03,"Kab. Mamuju Utara bagian selatan, Kab. Mamuju Tengah bagian utara",,,,,,,,N,JUL,SAMA,101
+542,SULBAR_04,"Kab. Mamuju Tengah bagian selatan, Kab. Mamuju bagian barat",,,,,,,,N,JUL,SAMA,101
+543,SULBAR_05,"Kab. Mamuju bagian timur, Kab. Mamasa bagian barat",JUN III,MAJU 2,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,101
+544,SULBAR_06,"Sebagian kecil Kab. Mamuju bagian timut(Kalumpang bagian timur), Kab. Mamasa bagian timur",JUN III,MAJU 2,BN,AGT,SAMA,11,LEBIH PANJANG >= 3,,,,101
+545,SULBAR_07,"Kab. Mamuju bagian barat, Kab. Mamasa bagian barat (sebagian kecil Mambi), Kab. Majene bagian utara",JUL I,MAJU 1,BN,AGT,SAMA,9,LEBIH PANJANG 1,,,,101
+546,SULBAR_08,"Kab. Mamuju bagian timur, sebagian kecil Kab Mamuju Tengah bagian selatan",JUN III,MAJU > 3,BN,AGT,MAJU > 1,11,LEBIH PANJANG >= 3,,,,101
+547,SULBAR_09,"Sebagian besar Kab. Mamasa bagian timur, sebagian kecil Kab. Polewali Mandar bagian utara",JUL II,MAJU 2,BN,AGT,MAJU 1,8,SAMA,,,,101
+548,SULBAR_10,Sebagian kecil Kab. Mamuju bagian timur (sebagian kecil wilayah Kecamatan Kalumpang),JUN III,MAJU 2,BN,AGT,SAMA,11,LEBIH PANJANG 1,,,,102
+549,SULBAR_11,"Sebagian besar Kab. Polewali Mandar, Kab. Majene bagian barat, sebagian kecil Kab. Mamasa bagian selatan",JUL II,SAMA,BN,AGT,SAMA,8,LEBIH PENDEK 2,,,,102
+550,SULBAR_12,"Kab. Majene bagian tengah, Kab. Polewali Mandar bagian barat",JUN I,MAJU 1,BN,AGT,SAMA,12,LEBIH PENDEK 1,,,,102
+551,SULBAR_13,"Kab. Majene bagian timur, Kab. Polewali Mandar bagian tengah",JUN II,MAJU 1,BN,AGT,SAMA,11,LEBIH PENDEK 1,,,,102
+552,SULBAR_14,"Kab. Majene bagian selatan, Kab. Polewali Mandar bagian barat",FEB I,MAJU 1,BN,AGT,SAMA,28,SAMA,,,,102
+553,SULSEL_01,Seluruh Kecamatan di Kabupaten Kepulauan Selayar,APR I,MAJU 3,BN,SEP,SAMA,25,LEBIH PANJANG >= 3,,,,102
+554,SULSEL_02,"Pesisir Barat Takalar, sebagian Jeneponto bagian barat dan sebagian Gowa bagian barat",APR I,MAJU 2,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,102
+555,SULSEL_03,"Sebagian kecil Takalar bagian timur, sebagian besar Jeneponto, Gowa bagian selatan dan sebagian kecil Bantaeng bagian barat",APR I,MAJU 3,BN,AGT,SAMA,25,LEBIH PANJANG >= 3,,,,102
+556,SULSEL_04,"Sebagian kecil Jenenponto bagian timur, sebagian besar Bantaeng dan sebagian kecil Bulukumba bagian barat",JUL II,MAJU 1,BN,SEP,SAMA,15,LEBIH PANJANG >= 3,,,,102
+557,SULSEL_05,Sebagian besar Bulukumba bagian timur dan selatan,JUL II,MAJU 1,N,SEP,SAMA,25,LEBIH PANJANG >= 3,,,,102
+558,SULSEL_06,"sebagian Barru bagian barat, sebagian besar Pangkep, sebagian Maros bagian barat, sebagian besar Makassar, sebagian Gowa",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG 2,,,,102
+559,SULSEL_07,"Barru bagian selatan, Pangkep bagian timur, sebagian besar Maros dan sebagian besar Gowa, sebagian kecil Bone bagian barat dan sebagian kecil Takalar bagian utara",MEI II,MAJU 3,BN,AGT,SAMA,14,LEBIH PANJANG 1,,,,103
+560,SULSEL_08,"Sebagian kecil Bone Selatan, Sinjai bagian barat, sebagian kecil Gowa, sebagian kecil Bulukumba bagian barat dan Bantaeng bagian utara",JUL III,SAMA,BN,SEP,SAMA,12,LEBIH PANJANG 1,,,,103
+561,SULSEL_09,"Sebagian kecil Bone Selatan, sebagian besar Sinjai dan Bulukumba bagian utara",JUL III,MAJU 1,BN,SEP,SAMA,14,LEBIH PANJANG >= 3,,,,103
+562,SULSEL_10,"Barru bagian Utara, Pare2 bagian selatan, Sebagian kecil Sidrap bagian selatan, Soppeng bagian barat",MEI I,MAJU 1,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,103
+563,SULSEL_11,"sebagian kecil Pinrang bagian selatan, Sidrap bagian barat, sebagian besar Soppeng dan sebagian kecil Wajo bagian selatan",MEI III,MAJU > 3,BN,AGT,MAJU 1,18,LEBIH PANJANG >= 3,,,,103
+564,SULSEL_12,"Soppeng bagian selatan, Barru bagian selatan, Bone bagian barat, sebagian kecil Pangkep dan Gowa bagian utara",JUN III,MAJU 3,BN,AGT,MAJU 1,15,LEBIH PANJANG >= 3,,,,103
+565,SULSEL_13,Bone bagian timur dan sebagian kecil Sinjai,JUL III,MAJU 1,N,SEP,SAMA,22,LEBIH PANJANG 1,,,,103
+566,SULSEL_14,"Sebagian kecil Enrekang bagian selatan, Sidrap bagian tengah, Wajo bagian selatan, sebagian kecil Bone bagian utara dan sebagian kecil Soppeng bagian utara",JUL II,MAJU 1,N,AGT,MAJU 1,23,LEBIH PENDEK 1,,,,103
+567,SULSEL_15,"Pinrang bagian selatan, sebagian besar Pare2 dan sebagian kecil Sidrap bagian barat",MEI III,MAJU 2,BN,AGT,SAMA,13,LEBIH PENDEK 2,,,,103
+568,SULSEL_16,"Enrekang bagian selatan, sebagian kecil Sidrap bagian utara dan sebagian Luwu bagian selatan",JUL III,MAJU 1,BN,SEP,SAMA,7,LEBIH PENDEK 1,,,,104
+569,SULSEL_17,"Sidrap bagian timur, Wajo bagian utara dan sebagian Luwu bagian selatan",JUL II,MAJU 2,BN,SEP,SAMA,8,SAMA,,,,104
+570,SULSEL_18,Sebagian besar Pinrang dan sebagian Tana Toraja bagian barat,JUN III,MAJU 2,BN,AGT,SAMA,10,SAMA,,,,104
+571,SULSEL_19,"Sebagian besar Tana Toraja, sebagian Toraja Utara bagian selatan, Enrekang bagian utara, sebagian Pinrang bagian timur dan Luwu bagian barat",JUL I,SAMA,BN,AGT,SAMA,9,LEBIH PENDEK 2,,,,104
+572,SULSEL_20,Sebagian Luwu bagian utara dan Palopo bagian selatan,JUL III,MAJU 1,BN,SEP,SAMA,7,LEBIH PENDEK 1,,,,104
+573,SULSEL_21,"Sebagian kecil Tana Toraja bagian utara, sebagian besar Toraja utara, Palopo bagian Utara, sebagian Luwu Utara dan sebagian kecil Luwu Utara",JUL III,MAJU 1,N,AGT,MAJU 1,7,LEBIH PENDEK 1,,,,104
+574,SULSEL_22,Luwu Utara bagian selatan dan sebagian Luwu bagian utara,,,,,,,,BN,AGT,SAMA,104
+575,SULSEL_23,Luwu Utara bagian utara dan sebagian besar Luwu Timur,AGT I,MAJU > 3,BN,AGT,MAJU > 1,6,LEBIH PANJANG 2,,,,104
+576,SULSEL_24,Luwu Timur bagian timur,AGT I,MAJU 3,N,SEP,SAMA,5,SAMA,,,,104
+577,SULTRA_01,Kolaka Utara bagian utara,AGT I,MAJU 1,N,SEP,SAMA,6,LEBIH PENDEK 1,,,,104
+578,SULTRA_02,"Sebagian Kolaka Timur, sebagian Kolaka Utara, sebagian Konawe, sebagian kecil Konawe Utara",AGT I,SAMA,N,OKT,MUNDUR 1,8,LEBIH PENDEK 1,,,,104
+579,SULTRA_03,"Sebagian Konawe, sebagian besar Konawe Utara",JUL III,SAMA,N,SEP,SAMA,11,SAMA,,,,104
+580,SULTRA_04,"Sebagian Kolaka, sebagian Kolaka Timur, sebagian Kolaka Utara",JUL I,MAJU 2,N,AGT,SAMA,14,LEBIH PANJANG 2,,,,105
+581,SULTRA_05,"Sebagian kecil Kolaka, sebagian kecil Kolaka Timur, Kolaka Utara bagian selatan",JUL II,MAJU 1,N,AGT,SAMA,12,LEBIH PANJANG 2,,,,105
+582,SULTRA_06,"Sebagian kecil Kolaka Timur, sebagian Konawe, sebagian kecil Konawe Utara",JUL II,MAJU 1,BN,SEP,SAMA,16,LEBIH PANJANG >= 3,,,,105
+583,SULTRA_07,"Sebagian Konawe, Konawe Utara bagian selatan",JUL III,SAMA,BN,SEP,SAMA,15,LEBIH PANJANG 1,,,,105
+584,SULTRA_08,"Sebagian Bombana, sebagian besar Kolaka Timur, sebagian Konawe, Konawe Selatan bagian barat",JUL I,MAJU 2,N,SEP,SAMA,21,LEBIH PANJANG >= 3,,,,105
+585,SULTRA_09,"Sebagian kecil Bombana, sebagian besar Kolaka, sebagian Kolaka Timur",JUN II,MAJU 1,N,AGT,MAJU 1,19,LEBIH PANJANG >= 3,,,,105
+586,SULTRA_10,"Bombana bagian Tengah, sebagian Kolaka",JUN II,MAJU 1,N,AGT,MAJU 1,18,LEBIH PANJANG >= 3,,,,105
+587,SULTRA_11,"Bombana bagian Selatan, sebagian kecil Kolaka",JUN II,MAJU 1,N,SEP,MUNDUR 1,18,LEBIH PANJANG 2,,,,105
+588,SULTRA_12,"Sebagian kecil Bombana, Konawe Selatan bagian tengah",JUN III,MAJU 3,N,SEP,SAMA,17,LEBIH PANJANG >= 3,,,,105
+589,SULTRA_13,"Sebagian kecil Konawe, Konawe Kepulauan, Konawe Selatan bagian timur, Kota Kendari",JUL II,SAMA,N,SEP,SAMA,15,LEBIH PANJANG 2,,,,105
+590,SULTRA_14,"Buton bagian timur, Buton Selatan bagian timur, sebagian besar Buton Utara, Kota Bau Bau bagian timur, sebagian Muna",JUL I,MAJU 1,BN,SEP,SAMA,16,LEBIH PANJANG >= 3,,,,105
+591,SULTRA_15,"Buton Tengah bagian Utara, sebagian besar Muna, Muna Barat",JUN III,MAJU 2,BN,SEP,SAMA,17,LEBIH PANJANG >= 3,,,,105
+592,SULTRA_16,Bombana dan Buton Tengah di Pulau Kabaena dan Sekitarnya,JUN I,MAJU 2,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,106
+593,SULTRA_17,"Sebagian Buton, Buton Tengah bagian selatan",JUL I,SAMA,AN,AGT,MAJU 1,15,LEBIH PANJANG 1,,,,106
+594,SULTRA_18,"Buton bagian Barat, Buton Selatan bagian barat, Sebagian kecil Buton Utara, Kota Bau Bau Bagian barat, Sebagian kecil Muna",JUN III,MAJU 2,BN,SEP,SAMA,17,LEBIH PANJANG >= 3,,,,106
+595,SULTRA_19,Wakatobi,JUN II,MAJU 2,BN,SEP,SAMA,18,LEBIH PANJANG >= 3,,,,106
+596,MALUT_01,Kab. Pulau Morotai,JUL II,MAJU 2,BN,SEP,SAMA,9,LEBIH PANJANG 1,,,,106
+597,MALUT_02,"Sebagian kecil Kab. Halmahera Barat, sebagian besar Kab. Halmahera Utara",AGT I,SAMA,N,SEP,SAMA,7,LEBIH PENDEK 1,,,,106
+598,MALUT_03,"Sebagian kecil Kab. Halmahera Barat, sebagian besar Kab. Halmahera Utara",AGT I,SAMA,BN,SEP,SAMA,7,LEBIH PANJANG 1,,,,106
+599,MALUT_04,"Sebagian besar Kab. Halmahera Barat, sebagian kecil Kab. Halmahera Utara",AGT I,SAMA,BN,SEP,MUNDUR 1,7,LEBIH PANJANG 1,,,,106
+600,MALUT_05,"Sebagian kecil Halmahera Barat, sebagian kecil Halmahera Tengah, sebagian kecil Halmahera Timur, sebagian kecil Halmahera Utara, Kota Ternate, Kota Tidore Kepulauan",AGT I,SAMA,BN,SEP,SAMA,8,SAMA,,,,106
+601,MALUT_06,Kab. Halmahera Timur,AGT I,SAMA,BN,SEP,SAMA,7,LEBIH PANJANG 1,,,,106
+602,MALUT_07,"Sebagian besar Kab. Halmahera Tengah, Sebagian kecil Kab. Halmahera Timur",AGT I,SAMA,BN,SEP,SAMA,8,SAMA,,,,106
+603,MALUT_08,Kab. Halmahera Tengah,SEP III,MUNDUR 1,BN,OKT,MUNDUR 1,4,SAMA,,,,106
+604,MALUT_09,"Sebagian Halmahera Selatan, sebagian Halmahera Tengah, sebagian Kota Tidore Kepulauan",AGT I,SAMA,BN,OKT,MUNDUR 1,9,LEBIH PENDEK 1,,,,107
+605,MALUT_10,Kab. Halmahera Selatan,JUL I,MAJU 3,BN,OKT,SAMA,12,LEBIH PANJANG 2,,,,107
+606,MALUT_11,Kab. Halmahera Selatan,JUL II,MAJU 2,BN,OKT,MUNDUR 1,11,LEBIH PANJANG 1,,,,107
+607,MALUT_12,Kab. Halmahera Selatan,JUL II,MAJU > 3,N,AGT,MAJU > 1,16,LEBIH PANJANG >= 3,,,,107
+608,MALUT_13,Kab. Kepulauan Sula,JUL II,SAMA,BN,AGT,MAJU > 1,16,LEBIH PANJANG >= 3,,,,107
+609,MALUT_14,Kab. Kepulauan Sula,JUN II,MAJU > 3,BN,AGT,MAJU > 1,18,LEBIH PANJANG >= 3,,,,107
+610,MALUT_15,Kab. Pulau Taliabu,JUL III,MUNDUR 1,N,SEP,MAJU 1,15,LEBIH PANJANG 2,,,,107
+611,MALUKU_01,"Kab. Buru bagian barat, Kab. Buru Selatan bagian barat",JUL III,MUNDUR > 3,BN,AGT,MUNDUR > 1,10,LEBIH PANJANG >= 3,,,,107
+612,MALUKU_02,"Kab. Buru bagian barat, Kab. Buru Selatan bagian barat",,,,,,,,BN,AGT,MUNDUR > 1,107
+613,MALUKU_03,"Kab. Buru bagian barat daya, Kab. Buru Selatan bagian tengah",AGT I,MAJU > 3,BN,AGT,MAJU > 1,9,LEBIH PANJANG >= 3,,,,107
+614,MALUKU_04,Kab. Buru bagian pesisir utara,MEI I,SAMA,BN,SEP,MUNDUR > 1,22,LEBIH PANJANG >= 3,,,,107
+615,MALUKU_05,"Kab. Buru bagian tengah, Kab. Buru Selatan bagian utara",JUL III,MAJU 1,BN,AGT,MAJU 1,10,LEBIH PANJANG 1,,,,107
+616,MALUKU_06,"Kab. Buru bagian tenggara, Kab. Buru Selatan bagian tenggara",AGT I,MAJU > 3,BN,SEP,MAJU 1,13,LEBIH PANJANG >= 3,,,,107
+617,MALUKU_07,"Kab. Seram Bagian Barat bagian barat laut, Kab. Maluku Tengah bagian pesisir utara",JUN III,MAJU > 3,BN,SEP,SAMA,18,LEBIH PANJANG >= 3,,,,108
+618,MALUKU_08,"Kab. Seram Bagian Barat bagian tengah, Kab. Maluku Tengah bagian pesisir utara",,,,,,,,BN,JUL,MAJU 1,108
+619,MALUKU_09,"Kab. Seram Bagian Barat bagian barat daya dan tengah, Kab. Maluku Tengah bagian barat daya",AGT I,MAJU > 3,BN,SEP,MAJU > 1,14,LEBIH PANJANG >= 3,,,,108
+620,MALUKU_10,"Kota Ambon, Kab. Maluku Tengah bagian barat daya (pulau ambon dan sekitarnya), Kab. Seram Bagian Barat bagian selatan",AGT I,MAJU > 3,BN,DES,MUNDUR 1,23,LEBIH PANJANG >= 3,,,,108
+621,MALUKU_11,"Kab. Maluku Tengah bagian tengah barat, Kab. Seram Bagian Barat bagian tengah timur",,,,,,,,BN,AGT,MUNDUR > 1,108
+622,MALUKU_12,Kab. Maluku Tengah bagian barat daya,SEP I,MAJU 3,BN,DES,MUNDUR 1,11,SAMA,,,,108
+623,MALUKU_13,Kab. Maluku Tengah bagian tengah,,,,,,,,BN,MAR,MUNDUR 1,108
+624,MALUKU_14,"Kab. Maluku Tengah bagian tengah timur, Kab. Seram Bagian Timur bagian tengah",,,,,,,,BN,JUL,MAJU 1,108
+625,MALUKU_15,"Kab. Maluku Tengah bagian pesisir utara, Kab. Seram Bagian Timur bagian pesisi utara dan pesisir selatan",JUN III,MAJU > 3,BN,AGT,MAJU 1,13,LEBIH PANJANG >= 3,,,,108
+626,MALUKU_16,"Kab. Maluku Tenggara bagian utara dan selatan, Kota Tual bagian barat",JUN I,MAJU 3,BN,AGT,SAMA,12,LEBIH PENDEK 1,,,,108
+627,MALUKU_17,"Kota Tual, Kab. Maluku Tenggara barat",JUN I,MAJU 3,BN,AGT,SAMA,19,LEBIH PANJANG >= 3,,,,108
+628,MALUKU_18,Kab. Maluku Tenggara bagian tengah,,,,,,,,BN,AGT,MUNDUR 1,108
+629,MALUKU_19,Kab. Kepulauan Aru bagian utara,JUN III,MAJU > 3,BN,SEP,SAMA,13,LEBIH PANJANG >= 3,,,,108
+630,MALUKU_20,Kab. Kepulauan Aru bagian tengah barat,JUL II,MAJU 2,BN,SEP,SAMA,8,SAMA,,,,108
+631,MALUKU_21,Kab. Kepulauan Aru bagian timur,JUN I,MAJU 3,BN,AGT,MAJU 1,12,SAMA,,,,109
+632,MALUKU_22,Kab. Kepulauan Aru bagian barat daya,JUN II,MAJU 2,N,SEP,SAMA,15,LEBIH PANJANG >= 3,,,,109
+633,MALUKU_23,"Kab. Kepulauan Tanimbar bagian utara, selatan dan pesisir barat, Kab. Maluku Barat Daya bagian timur",MEI III,MAJU 3,BN,AGT,SAMA,20,LEBIH PANJANG >= 3,,,,109
+634,MALUKU_24,Kab. Kepulauan Tanimbar bagian tengah,JUL I,SAMA,N,SEP,MUNDUR 1,13,LEBIH PENDEK 1,,,,109
+635,MALUKU_25,Kab. Maluku Barat Daya bagian barat,MEI II,SAMA,BN,SEP,MUNDUR 1,21,LEBIH PANJANG 2,,,,109
+636,PAPBAR_01,"Manokwari Utara, Manokwari Barat, Manokwari Timur",JUL III,MUNDUR 1,BN,AGT,MAJU > 1,10,LEBIH PENDEK >= 3,,,,109
+637,PAPBAR_02,"Sebagian besar Masni, Warmare dan Prafi",SEP II,MAJU 1,N,OKT,SAMA,4,LEBIH PENDEK 2,,,,109
+638,PAPBAR_03,Manokwari Selatan sebagian Oransbari bagian timur,JUL III,MAJU > 3,BN,OKT,SAMA,11,SAMA,,,,109
+639,PAPBAR_04,"Manokwari bagian timur Tanah Rubuh, Manokwari Selatan Ransiki, Momiwaren, Nenei, Oransbari bagian barat, Pegunungan Arfak Anggi Gida bagian timur",SEP III,MUNDUR 2,N,OKT,MUNDUR > 1,9,LEBIH PENDEK >= 3,,,,109
+640,PAPBAR_05,"Pegunungan Arfak sebagian Besar Pegunungan Arfak bagian Timur, Manokwari sebagian besar Sidey bagian timur laut, sebagian Prafi bagian barat daya, bagian selatan Warmare, bagian Barat Tanah Rubuh, Manokwari Selatan secagian kecil Barat Laut Dataran Isim, Teluk Bintuni sebagian kecil Dataran Beimes bagian utara",NOV I,MAJU 1,N,NOV,MAJU 1,5,LEBIH PANJANG 1,,,,109
+641,PAPBAR_06,"Teluk Bintuni sebagian Teluk Bintuni bagian tenggara, sebagian Kecil Teluk Wondama Bagian Utara",,,,,,,,N,AGT,MUNDUR 1,110
+642,PAPBAR_07,"Teluk Bintuni bagian tengah, Merdey, Moskona Selatan",,,,,,,,N,AGT,MUNDUR 1,110
+643,PAPBAR_08,"Sebagian Sorong Selatan bagian selatan, Teluk Bintuni bagian selatan",,,,,,,,N,JUL,SAMA,110
+644,PAPBAR_09,"Kaimana sebagian Kaimana bagian utara, Teluk Wondama sebagian besar Teluk Wondama, Teluk Bintuni sebagian Teluk Bintuni bagian selatan",,,,,,,,N,MAR,MUNDUR 1,110
+645,PAPBAR_10,Kaimana sebagian Kaimana bagian timur,,,,,,,,N,AGT,MUNDUR 1,110
+646,PAPBAR_11,"Sebagian Fakfak bagian timur, Kaimana sebagian Kaimana bagian selatan, Teluk Bintuni sebagian Teluk Bintuni bagian selatan",JUN II,MAJU 2,BN,AGT,SAMA,10,LEBIH PANJANG 1,,,,110
+647,PAPBAR_12,Sebagian Fakfak bagian barat,,,,,,,,N,AGT,MUNDUR 1,110
+648,PAPBAR_13,"Sebagian Fakfak bagian selatan, sebagian Kecil Kaimana bagian barat",,,,,,,,N,AGT,MUNDUR 1,110
+649,PAPBAR_14,"Manokwari Sidey bagian barat. Pegunungan Arfak Testega bagian barat. Teluk Bintuni Moskona Timur, Masyeta, sebagian Biscoop bagian utara, Tambrauw Kebar Timur",FEB III,MUNDUR 1,N,MAR,SAMA,4,SAMA,,,,110
+650,PAPBAR_15,Tambrauw pesisir utara,FEB II,MUNDUR 1,N,MAR,SAMA,5,SAMA,,,,110
+651,PAPBAR_16,"Sebagian kecil Sayosa bagian utara, sebagian besar Tambrauw, Teluk Bintuni sebagian kecil Moskona Utara,",SUDAH MK,SUDAH MK,BN,MAR,SAMA,8,LEBIH PANJANG >= 3,,,,110
+652,PAPBAR_17,"Sebagian besar Maybrat, sebagian besar Sayosa, Klamono, Salawati bagian timur, Segun, Klabot dan Beraur",,,,,,,,N,MAR,MUNDUR 1,111
+653,PAPBAR_18,"Sorong Selatan bagian tengah, Teluk Bintuni sebagian Teluk Bintuni bagian barat",,,,,,,,N,AGT,MUNDUR 1,111
+654,PAPBAR_19,"Kota Sorong, Sorong Timur, Sorong Utara, Sorong Barat, Aimas, Mayamuk, Makbon, Raja Ampat Salawati",,,,,,,,N,APR,MUNDUR > 1,111
+655,PAPBAR_20,Raja Ampat Kota Waisai dan seluruh Kepulauan Waigeo,OKT I,SAMA,N,OKT,SAMA,3,SAMA,,,,111
+656,PAPBAR_21,Raja Ampat Kepulauan Misool,SEP I,MAJU 1,N,SEP,MAJU 1,6,LEBIH PANJANG 2,,,,111
+657,PAPUA_01,"Kota Jayapura, Keerom bagian utara, Jayapura bagian timur",,,,,,,,BN,JUL,SAMA,111
+658,PAPUA_02,"Jayapura bagian utara, Sarmi bagian timur",MEI II,MAJU 1,N,AGT,SAMA,14,LEBIH PENDEK 1,,,,111
+659,PAPUA_03,Sarmi bagian timur laut,,,,,,,,N,AGT,MUNDUR 1,111
+660,PAPUA_04,"Mamberamo Raya bagian utara, Sarmi bagian barat",,,,,,,,BN,JUN,MAJU 1,111
+661,PAPUA_05,Kepulauan Yapen,,,,,,,,BN,JUN,MAJU 1,111
+662,PAPUA_06,"Biak Numfor, Supiori",,,,,,,,N,AGT,MUNDUR 1,111
+663,PAPUA_07,Biak Numfor,,,,,,,,N,AGT,MUNDUR 1,111
+664,PAPUA_08,Keerom bagian tengah,JUN II,MAJU > 3,N,JUL,MAJU 1,7,LEBIH PANJANG 1,,,,111
+665,PAPUA_09,"Sebagian Jayapura, Keerom bagian barat laut",JUN I,SAMA,N,JUL,MAJU 1,12,SAMA,,,,112
+666,PAPUA_10,"Jayapura bagian barat laut, Sarmi bagian tengah, Mamberamo Raya bagian tenggara",,,,,,,,N,AGT,MUNDUR 1,112
+667,PAPUA_11,"Mamberamo Raya bagian tengah, Sarmi bagian tengah",,,,,,,,N,AGT,MUNDUR 1,112
+668,PAPUA_12,"Sebagian besar Waropen, Mamberamo Raya bagian barat, Puncak Jaya bagian utara, Nabire bagian timur laut",,,,,,,,N,MAR,MAJU 1,112
+669,PAPUA_13,"Keerom bagian selatan, Jayapura bagian tenggara, Peg. Bintang bagian utara, Yahukimo bagian utara, Yalimo bagian utara",MEI III,SAMA,N,AGT,MAJU 1,9,LEBIH PENDEK >= 3,,,,112
+670,PAPUA_14,"Jayapura bagian barat, Sarmi bagian selatan, Mamberamo Raya bagian timur",,,,,,,,N,AGT,MUNDUR 1,112
+671,PAPUA_15,"Jayapura bagian barat daya, Sarmi bagian selatan, Yalimo bagian utara, Mamberamo Tengah bagian utara, Tolikara bagian timur laut, Sebagian Mamberamo Raya",,,,,,,,N,AGT,MUNDUR 1,112
+672,PAPUA_16,"Mamberamo tengah bagian tengah, sebagian besar Yalimo, Tolikara, bagian tengah, Yahukimo bagian utara",,,,,,,,N,AGT,MUNDUR 1,112
+673,PAPUA_17,"Intan Jaya bagian timur laut, Mamberamo Raya bagian barat daya, Puncak Jaya bagian utara, Puncak bagian utara, Waropen bagian barat daya",,,,,,,,N,MEI,MUNDUR 1,112
+674,PAPUA_18,"Sebagian Intan Jaya, Nabire bagian timur, Paniai bagian utara, Puncak bagian utara,",,,,,,,,N,AGT,MUNDUR 1,112
+675,PAPUA_19,"Sebagian besar Nabire, Intan Jaya bagian utara, Waropen bagian barat daya",,,,,,,,N,MEI,MUNDUR 1,113
+676,PAPUA_20,Pegunungan Bintang bagian timur laut dan tengah,,,,,,,,N,AGT,MUNDUR 1,113
+677,PAPUA_21,"Pegunungan Bintang bagian barat, Yahukimo bagian timur",,,,,,,,N,AGT,MUNDUR 1,113
+678,PAPUA_22,"Jayawijaya, Lanny Jaya, Mamberamo Tengah bagian selatan, Yalimo bagian barat daya, Tolikara bagian selatan, Yahukimo bagian tengah, Puncak bagian timur, Puncak Jaya bagian selatan, Pegunungan Tengah bagian tengah dan barat, Yalimo bagian barat",MEI III,MAJU 1,BN,AGT,SAMA,16,LEBIH PANJANG >= 3,,,,113
+679,PAPUA_23,"Puncak bagian selatan, Intan Jaya bagian selatan, Paniai bagian timur, Puncak Jaya bagian tengah",,,,,,,,N,AGT,MUNDUR 1,113
+680,PAPUA_24,"Intan Jaya bagian selatan, sebagian Paniai, Mamberamo Raya bagian selatan, Nabire bagian selatan, Puncak bagian tengah, Puncak Jaya bagian tengah, Tolikara bagian utara",,,,,,,,N,AGT,MUNDUR 1,113
+681,PAPUA_25,Nabire bagian barat,,,,,,,,BN,AGT,MUNDUR 1,113
+682,PAPUA_26,Nabire bagian barat laut,,,,,,,,BN,MAR,MUNDUR 1,113
+683,PAPUA_27,Pegunungan Bintang bagian timur dan selatan,,,,,,,,N,AGT,MUNDUR 1,113
+684,PAPUA_28,"Pegunungan Bintang bagian selatan, Yahukimo bagian selatan",,,,,,,,N,AGT,MUNDUR 1,113
+685,PAPUA_29,"Pegunungan Bintang bagian selatan, Yahukimo bagian tengah",,,,,,,,N,AGT,SAMA,114
+686,PAPUA_30,Paniai bagian selatan,,,,,,,,N,AGT,SAMA,114
+687,PAPSEL_01,"Dogiyai bagian utara, Mimika bagian barat",,,,,,,,BN,AGT,SAMA,114
+688,PAPSEL_02,"Deiyai bagian utara dan tengah, Dogiyai bagian barat dan tengah",,,,,,,,N,AGT,MUNDUR 1,114
+689,PAPSEL_03,"Deiyai bagian barat, Dogiyai bagian selatan, Mimika bagian pesisir",,,,,,,,N,AGT,SAMA,114
+690,PAPSEL_04,Asmat bagian timur,,,,,,,,N,AGT,MUNDUR 1,114
+691,PAPSEL_05,"Nduga bagian selatan, Asmat bagian utara, Mimika bagian utara",,,,,,,,N,AGT,SAMA,114
+692,PAPSEL_06,"Nduga bagian selatan, Mimika bagian utara",AGT I,SAMA,N,SEP,SAMA,6,LEBIH PENDEK 2,,,,114
+693,PAPSEL_07,"Asmat bagian utara, Bovendigoel bagian utara",,,,,,,,N,AGT,MUNDUR 1,114
+694,PAPSEL_08,"Boven Digoel Tengah, Mappi Utara, Asmat Selatan",,,,,,,,N,AGT,MUNDUR 1,114
+695,PAPSEL_09,"Mappi bagian tengah, mappi bagian barat dan timur, Merauke bagian utara",,,,,,,,N,AGT,SAMA,114
+696,PAPSEL_10,"Merauke bagian utara, Mappi bagian selatan",MEI III,MAJU 1,BN,AGT,MAJU 1,12,LEBIH PENDEK 2,,,,114
+697,PAPSEL_11,Merauke bagian barat daya,MEI III,MUNDUR 1,N,AGT,MAJU 1,18,LEBIH PANJANG 1,,,,114
+698,PAPSEL_12,"Merauke bagian barat, merauke bagian tengah, merauke bagian timur, merauke bagian selatan",MEI III,MUNDUR 1,N,AGT,MAJU 1,18,LEBIH PANJANG 1,,,,114
+699,PAPSEL_13,Merauke bagian tenggara,MEI II,SAMA,N,AGT,MAJU 1,19,SAMA,,,,115

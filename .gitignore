@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# PDF source (terlalu besar untuk GitHub, unduh dari BMKG)
+*.pdf
+Buku-PMK26.pdf
+
+# Sementara
+*.tmp
+*.log.bak

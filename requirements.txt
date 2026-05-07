@@ -1,0 +1,2 @@
+pdfplumber>=0.10
+plotly>=5.0

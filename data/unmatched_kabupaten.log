@@ -1,0 +1,86 @@
+Total unmatched ZOM: 24
+
+Per provinsi BMKG (unmatched ZOM count):
+  KEPRI: 6
+  JAMBI: 4
+  SUMSEL: 4
+  BENGKULU: 3
+  BANTENDKI: 3
+  JATENG: 1
+  BALI: 1
+  MALUKU: 1
+  PAPBAR: 1
+
+=== Detail ===
+
+[KEPRI_01] reason=no kab matched
+  daerah: Pulau Jemaja
+
+[KEPRI_06] reason=no kab matched
+  daerah: Pulau Rempang
+
+[KEPRI_07] reason=no kab matched
+  daerah: Pulau Galang
+
+[KEPRI_10] reason=no kab matched
+  daerah: Singkep Barat
+
+[KEPRI_11] reason=no kab matched
+  daerah: Singkep
+
+[KEPRI_12] reason=no kab matched
+  daerah: Pulau Siantan dan Matak
+
+[JAMBI_01] reason=no kab matched
+  daerah: Dendang, Muara Sabak, Nipah Panjang, Rantau Rasau, Sadu
+
+[JAMBI_02] reason=no kab matched
+  daerah: Jambi Luar kota, Kumpeh, Maro sebo, Tungkal Ilir, Dendang, Mendahara, MUara Sabak, Nipah panjang, Rantau Rasau, Sadu
+
+[JAMBI_03] reason=no kab matched
+  daerah: Pengabuan, Tungkal Ulu
+
+[JAMBI_05] reason=no kab matched
+  daerah: Jujuhan, Tanah Sepenggal, Tanah tumbuh, Rimbo Bujang
+
+[BENGKULU_01] reason=no kab matched
+  daerah: Muko Muko bagian timur
+
+[BENGKULU_02] reason=no kab matched
+  daerah: Muko Muko bagian tengah
+
+[BENGKULU_03] reason=no kab matched
+  daerah: Muko Muko bagian barat
+
+[SUMSEL_05] reason=no kab matched
+  daerah: OKI bagian timur
+
+[SUMSEL_11] reason=no kab matched
+  daerah: OKI bagian barat, Sebagain besar OKU Timur
+
+[SUMSEL_12] reason=no kab matched
+  daerah: OKI bagian selatan, OKU bagian selatan
+
+[SUMSEL_14] reason=no kab matched
+  daerah: OKU bagian selatan, OKU Selatan bagian timur, Sebagian kecil OKU Timur bagian selatan
+
+[BANTENDKI_03] reason=no kab matched
+  daerah: Kec. Malingping, Bayah bagian selatan, Cihara bagian selatan, Cijaku bagian selatan, Cilograng bagian selatan, Panggarangan bagian selatan
+
+[BANTENDKI_15] reason=no kab matched
+  daerah: Jakarta Barat (Kebon Jeruk, Kembangan, Palmerah), Jakarta Pusat (Cempaka Putih, Johar Baru, Menteng, Senen, Tanah Abang ), Jakarta Timur (Jatinegara, Makasar, Pulogadung, Matraman), Jakarta Selatan (Kebayoran Lama, Pesanggrahan, Setia Budi, Tebet)
+
+[BANTENDKI_16] reason=no kab matched
+  daerah: Jakarta Selatan (Cilandak, Kebayoran Baru, Mampangprapatan, Pancoran, Jagaraksa,
+
+[JATENG_54] reason=no kab matched
+  daerah: Pulau Karimun Jawa
+
+[BALI_20] reason=no kab matched
+  daerah: Pulau Nusa Penida
+
+[MALUKU_24] reason=no kab matched
+  daerah: Kab. Kepulauan Tanimbar bagian tengah
+
+[PAPBAR_02] reason=no kab matched
+  daerah: Sebagian besar Masni, Warmare dan Prafi
